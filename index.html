@@ -986,6 +986,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <div class="ex-bar">
                 <span class="ex-status" data-ex-status="ex-m1-l1">vazio</span>
                 <button class="ex-btn" data-ex-copy="ex-m1-l1">Copiar</button>
+                <button class="ex-btn" data-ex-prompt="ex-m1-l1">Prompt para IA</button>
                 <button class="ex-btn send" data-ex-send="ex-m1-l1">Enviar para revisão</button>
               </div>
             </div>
@@ -1074,6 +1075,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <div class="ex-bar">
                 <span class="ex-status" data-ex-status="ex-m1-l2">vazio</span>
                 <button class="ex-btn" data-ex-copy="ex-m1-l2">Copiar</button>
+                <button class="ex-btn" data-ex-prompt="ex-m1-l2">Prompt para IA</button>
                 <button class="ex-btn send" data-ex-send="ex-m1-l2">Enviar para revisão</button>
               </div>
             </div>
@@ -1171,6 +1173,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <div class="ex-bar">
                 <span class="ex-status" data-ex-status="ex-m1-l3">vazio</span>
                 <button class="ex-btn" data-ex-copy="ex-m1-l3">Copiar</button>
+                <button class="ex-btn" data-ex-prompt="ex-m1-l3">Prompt para IA</button>
                 <button class="ex-btn send" data-ex-send="ex-m1-l3">Enviar para revisão</button>
               </div>
             </div>
@@ -1274,6 +1277,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <div class="ex-bar">
                 <span class="ex-status" data-ex-status="ex-m1-l4">vazio</span>
                 <button class="ex-btn" data-ex-copy="ex-m1-l4">Copiar</button>
+                <button class="ex-btn" data-ex-prompt="ex-m1-l4">Prompt para IA</button>
                 <button class="ex-btn send" data-ex-send="ex-m1-l4">Enviar para revisão</button>
               </div>
             </div>
@@ -2159,6 +2163,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <div class="ex-bar">
               <span class="ex-status" data-ex-status="ex-m17">vazio</span>
               <button class="ex-btn" data-ex-copy="ex-m17">Copiar</button>
+              <button class="ex-btn" data-ex-prompt="ex-m17">Prompt para IA</button>
               <button class="ex-btn send" data-ex-send="ex-m17">Enviar para revisão</button>
             </div>
           </div>
@@ -2399,6 +2404,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <div class="ex-bar">
               <span class="ex-status" data-ex-status="ex-m18">vazio</span>
               <button class="ex-btn" data-ex-copy="ex-m18">Copiar</button>
+              <button class="ex-btn" data-ex-prompt="ex-m18">Prompt para IA</button>
               <button class="ex-btn send" data-ex-send="ex-m18">Enviar para revisão</button>
             </div>
           </div>
@@ -2804,7 +2810,9 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 
             <h5>O caderno de exercícios</h5>
             <p>Cada exercício e cada entrega de módulo tem um campo de escrita logo abaixo do enunciado. O texto é <strong>salvo automaticamente neste navegador</strong> enquanto você digita — pode fechar a página e voltar depois sem perder nada.</p>
-            <p>Ao terminar, clique em <strong>Enviar para revisão</strong>: a resposta é gravada em um arquivo na pasta <code>respostas/</code> do curso. Em seguida, peça a revisão no chat — o texto é lido, comentado e reescrito com você até ficar apresentável. O botão <strong>Copiar</strong> existe para quando você estiver acessando sem o servidor ligado.</p>
+            <p>Ao terminar, você tem três caminhos: <strong>Enviar para revisão</strong> (grava a resposta em arquivo na pasta <code>respostas/</code>, quando o servidor local está ligado); <strong>Prompt para IA</strong> (copia um pedido de correção já pronto — com o enunciado, a sua resposta e os critérios — basta colar em qualquer assistente); ou <strong>Copiar</strong> (copia só o texto).</p>
+            <p>O texto é salvo automaticamente no armazenamento local deste navegador. Se você limpar os dados do navegador ou trocar de aparelho, as respostas não vão junto — por isso existe o backup:</p>
+            <p><button class="btn primary" id="ex-exportar" type="button">Baixar todas as respostas (.md)</button> <span class="hint">gera um arquivo com tudo o que você já escreveu</span></p>
 
             <h5>As entregas</h5>
             <p>Cada módulo termina com uma entrega prática — um diagnóstico, um mapa, um projeto de lei, um plano de campanha. Não são exercícios decorativos: ao final do curso você terá um dossiê completo do seu município e um plano de mandato pronto para ser apresentado.</p>
@@ -3618,6 +3626,58 @@ async function copiarTexto(txt){
   }
 }
 
+function montarPrompt(id){
+  const ta=document.querySelector('[data-ex="'+id+'"]');
+  if(!ta)return '';
+  const caixa=ta.closest('.box')||ta.parentElement;
+  const titulo=ta.dataset.title||id;
+  const enunciado=Array.prototype.slice.call(caixa.querySelectorAll('p'))
+    .map(p=>p.textContent.trim()).filter(Boolean).join('\n');
+  const resposta=ta.value.trim();
+  return [
+    'Você é professor de Ciência Política e está corrigindo o exercício de um aluno que se prepara para ser vereador no Brasil.',
+    '',
+    '## Exercício',
+    titulo,
+    '',
+    enunciado,
+    '',
+    '## Resposta do aluno',
+    resposta,
+    '',
+    '## O que eu quero que você faça',
+    '1. Dê uma nota de 0 a 10, com justificativa curta e objetiva.',
+    '2. Aponte erros conceituais ou jurídicos, citando a norma ou o autor quando houver.',
+    '3. Diga o que está bom e deve ser mantido.',
+    '4. Liste 3 melhorias concretas, em ordem de impacto.',
+    '5. Reescreva a resposta em versão polida, mantendo o meu estilo e o mesmo tamanho.',
+    '6. Termine com uma pergunta que me faça pensar melhor sobre o tema.',
+    '',
+    'Responda em português do Brasil, direto ao ponto, sem elogios vazios.'
+  ].join('\n');
+}
+
+function exportarRespostas(){
+  const linhas=['# Caderno de exercícios — Ciência Política para Vereador','','Exportado em '+new Date().toLocaleString('pt-BR'),''];
+  let preenchidas=0;
+  document.querySelectorAll('.ex-input').forEach(ta=>{
+    const txt=ta.value.trim();
+    if(!txt)return;
+    preenchidas++;
+    linhas.push('## '+(ta.dataset.title||ta.dataset.ex),'');
+    linhas.push(txt,'');
+  });
+  if(!preenchidas) linhas.push('_Nenhuma resposta preenchida ainda._');
+  const blob=new Blob([linhas.join('\n')],{type:'text/markdown;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download='caderno-ciencia-politica.md';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+}
+
 function initExercicios(){
   document.querySelectorAll('.ex-input').forEach(ta=>{
     const id=ta.dataset.ex;
@@ -3635,7 +3695,19 @@ function initExercicios(){
     ta.addEventListener('blur',()=>{respostas[id]=ta.value;saveEx(respostas);upd();});
   });
 
+  const exp=document.getElementById('ex-exportar');
+  if(exp)exp.addEventListener('click',exportarRespostas);
+
   document.addEventListener('click',async e=>{
+    const pr=e.target.closest('[data-ex-prompt]');
+    if(pr){
+      const id=pr.dataset.exPrompt;
+      const ta=document.querySelector('[data-ex="'+id+'"]');
+      if(!ta.value.trim()){exStatus(id,'escreva algo antes de gerar o prompt',false);return}
+      const ok=await copiarTexto(montarPrompt(id));
+      exStatus(id,ok?'prompt copiado ✓ cole no seu LLM':'não foi possível copiar o prompt',ok);
+      return;
+    }
     const cp=e.target.closest('[data-ex-copy]');
     if(cp){
       const id=cp.dataset.exCopy;

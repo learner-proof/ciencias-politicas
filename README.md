@@ -1,16 +1,24 @@
 # Ciência Política para Vereador
 
-Curso interativo em um único arquivo HTML: 18 módulos no roteiro, Módulo 1 completo (4 lições), Módulos 17 e 18 (Administração Pública e regime jurídico dos mandatos), quizzes com correção comentada e caderno de exercícios com salvamento local.
+Curso interativo em um único arquivo HTML, para quem quer se eleger vereador no Brasil.
 
 **Acesse:** https://learner-proof.github.io/ciencias-politicas/
 
-## Contexto
+## Módulos publicados
 
-Estrutura curricular inspirada nos cursos de Ciências Sociais da UECE e da UFC, adaptada à formação de candidatos a vereador no Brasil.
+- **Módulo 1** — Política, poder e Estado (4 lições)
+- **Módulo 8** — Sistema eleitoral brasileiro (5 lições + calculadora de quociente eleitoral)
+- **Módulo 12** — Câmara Municipal e processo legislativo (5 lições)
+- **Módulo 17** — Administração Pública (5 lições)
+- **Módulo 18** — Regime jurídico dos mandatos (4 lições)
 
-## Conteúdo
+Total: 23 lições, 5 quizzes com 80 questões comentadas e caderno de exercícios com salvamento local.
 
-- Bloco I — Fundamentos (Módulos 1 a 4)
+## Roteiro completo
+
+18 módulos em 6 blocos, ~116 horas:
+
+- Bloco I — Fundamentos (1 a 4)
 - Bloco II — Sociedade e representação (5 a 7)
 - Bloco III — Eleições, campanha e ética (8 a 10)
 - Bloco IV — O ofício de vereador (11 a 14)

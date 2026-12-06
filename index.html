@@ -332,6 +332,22 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
   white-space:nowrap;vertical-align:middle}
 .read.borrow{color:#6b4ea8;border-color:rgba(107,78,168,.45)}
 .read.borrow:hover{background:#6b4ea8;color:#fff;border-color:#6b4ea8}
+
+/* calculadora eleitoral */
+.calc{margin:18px 0;padding:16px 18px;border:1.5px solid var(--line);border-radius:12px;background:#fcfaf5}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-bottom:14px}
+.calc-grid label{display:flex;flex-direction:column;gap:4px;font-family:var(--mono);font-size:.62rem;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.calc-grid input{border:1.5px solid var(--line2);border-radius:7px;padding:7px 9px;font-family:var(--sans);
+  font-size:.9rem;color:var(--ink);background:#fff}
+.calc-grid input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(11,107,79,.12)}
+.calc-out{margin-top:14px;font-size:.88rem;line-height:1.6}
+.calc-out table{width:100%;border-collapse:collapse;margin-top:10px;font-size:.84rem}
+.calc-out th{background:var(--nav);color:#fff;padding:7px 9px;text-align:left;font-size:.64rem;
+  letter-spacing:.06em;text-transform:uppercase}
+.calc-out td{padding:6px 9px;border-bottom:1px solid var(--line)}
+.calc-out .destaque{font-weight:700;color:var(--nav)}
+.calc-out .erro{color:var(--red);font-weight:600}
 .box.deep li{line-height:1.6;margin-bottom:8px}
 .bib li{margin-bottom:11px}
 .bib .note{font-family:var(--mono);font-size:.62rem;color:var(--mut);letter-spacing:.03em}
@@ -362,7 +378,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
   <button class="hamb" id="hamb" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
   <div class="brand">Ciência Política<small>Curso para Vereador</small></div>
   <div class="spacer"></div>
-  <div class="mini"><span id="plabel">Curso · 0 de 16</span><div class="track"><i id="pbar"></i></div></div>
+  <div class="mini"><span id="plabel">Curso · 0 de 28</span><div class="track"><i id="pbar"></i></div></div>
 </header>
 
 <div class="layout">
@@ -385,13 +401,15 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 7 · Partidos</a>
 
       <div class="navgroup">Bloco III · Eleições</div>
-      <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 8 · Sistema eleitoral</a>
+      <a href="#m8" data-view="m8"><span class="ic">&#9670;</span> 8 · Sistema eleitoral</a>
+      <a class="q-link" href="#m8-quiz" data-view="m8"><span class="ic">&#10003;</span> Quiz do Módulo 8</a>
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 9 · Campanha e financiamento</a>
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 10 · Ética e improbidade</a>
 
       <div class="navgroup">Bloco IV · O ofício</div>
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 11 · Município e Lei Orgânica</a>
-      <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 12 · Câmara e processo</a>
+      <a href="#m12" data-view="m12"><span class="ic">&#9670;</span> 12 · Câmara e processo</a>
+      <a class="q-link" href="#m12-quiz" data-view="m12"><span class="ic">&#10003;</span> Quiz do Módulo 12</a>
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 13 · Orçamento público</a>
       <a class="locked" href="#roteiro" data-view="roteiro"><span class="ic">&#9671;</span> 14 · Fiscalização e controle</a>
 
@@ -470,7 +488,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 
         <div class="section">
           <h2><span class="num">Trilha completa</span>18 módulos, seis blocos</h2>
-          <p class="sub">Carga total de 116 horas — cerca de quatro meses em ritmo de 7 horas por semana, ou seis meses em ritmo leve. Os módulos 1, 17 e 18 já estão publicados.</p>
+          <p class="sub">Carga total de 116 horas — cerca de quatro meses em ritmo de 7 horas por semana, ou seis meses em ritmo leve. Os módulos 1, 8, 12, 17 e 18 já estão publicados.</p>
           <div class="cards">
             <div class="card"><span class="n">Bloco I</span><h4>Fundamentos</h4><p>Módulos 1 a 4: política, Estado, democracia, instituições.</p></div>
             <div class="card"><span class="n">Bloco II</span><h4>Sociedade e representação</h4><p>Módulos 5 a 7: sociologia e antropologia política, partidos.</p></div>
@@ -636,7 +654,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 
         <div class="phase"><span class="pill">Bloco III</span><h3>Eleições, campanha e ética</h3></div>
 
-        <div class="mod">
+        <div class="mod avail">
           <div class="no">8</div>
           <div>
             <h4>Sistema eleitoral brasileiro</h4>
@@ -653,6 +671,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
                 <li><strong>Entrega:</strong> simulação — distribua 10.000 votos entre seis partidos, calcule cadeiras e o que seria preciso para você se eleger.</li>
               </ul>
             </details>
+            <a class="openlink" href="#m8">Abrir módulo &rarr;</a>
           </div>
         </div>
 
@@ -716,12 +735,12 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
           </div>
         </div>
 
-        <div class="mod">
+        <div class="mod avail">
           <div class="no">12</div>
           <div>
             <h4>Câmara Municipal e processo legislativo</h4>
             <p class="why">O regimento interno é o manual de armas do vereador. Quem o domina controla pauta, prazo e resultado.</p>
-            <div class="meta"><span>7 h</span><span>5 lições</span><span>15 questões</span></div>
+            <div class="meta"><span>7 h</span><span>5 lições</span><span>16 questões</span></div>
             <details><summary>Tópicos e entrega</summary>
               <ul>
                 <li>Composição, mesa diretora e comissões</li>
@@ -733,6 +752,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
                 <li><strong>Entrega:</strong> projeto de lei completo (ementa, justificativa e articulado) sobre um problema real do município.</li>
               </ul>
             </details>
+            <a class="openlink" href="#m12">Abrir módulo &rarr;</a>
           </div>
         </div>
 
@@ -1282,6 +1302,534 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
         <!-- ============ QUIZ ============ -->
         <div class="quiz" id="quiz-m1"></div>
 
+      </div>
+    </section>
+
+    <!-- ================= MODULO 8 ================= -->
+    <section class="view" id="view-m8">
+      <div class="wrap">
+        <div class="section">
+          <h2><span class="num">Módulo 8 · 7 horas</span>Sistema eleitoral brasileiro</h2>
+          <p class="sub">A eleição de vereador não se decide no voto: decide-se na aritmética. Este módulo ensina a conta que define quem entra e quem fica de fora.</p>
+        </div>
+
+        <div class="box deep" style="margin-top:0">
+          <h4>Objetivos do módulo</h4>
+          <p>Ao final, você será capaz de: <strong>(1)</strong> distinguir os sistemas majoritário e proporcional e o que cada um premia; <strong>(2)</strong> calcular quociente eleitoral e quociente partidário; <strong>(3)</strong> distribuir sobras pela maior média; <strong>(4)</strong> cumprir os prazos de filiação, domicílio e desincompatibilização; <strong>(5)</strong> calcular quantos votos você precisa para se eleger.</p>
+        </div>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 8.1</span>
+            <h3>Três sistemas, três lógicas</h3>
+            <p class="lede">O sistema eleitoral é uma máquina: ele define quem ganha antes de o eleitor votar.</p>
+          </div>
+          <div class="prose">
+            <p>Todo sistema eleitoral responde a duas perguntas: <em>como o eleitor vota</em> e <em>como os votos viram cadeiras</em>. A resposta muda completamente o comportamento de quem disputa.</p>
+
+            <table class="tbl">
+              <thead><tr><th>Sistema</th><th>Como funciona</th><th>Quem usa</th><th>O que premia</th></tr></thead>
+              <tbody>
+                <tr><td>Majoritário</td><td>quem tem mais votos leva a única cadeira</td><td>prefeito, senador, presidente</td><td>amplitude e aliança; voto útil</td></tr>
+                <tr><td>Proporcional</td><td>as cadeiras são divididas conforme os votos de cada partido</td><td>vereador, deputado</td><td>votação do partido e do candidato</td></tr>
+                <tr><td>Misto</td><td>parte majoritária, parte proporcional</td><td>Alemanha, Japão</td><td>combinação dos dois</td></tr>
+              </tbody>
+            </table>
+
+            <p>No município brasileiro, a combinação é híbrida: o <strong>prefeito</strong> é eleito pelo sistema majoritário (com segundo turno se houver mais de 200 mil eleitores) e os <strong>vereadores</strong> pelo proporcional.</p>
+
+            <h5>Lista aberta: o detalhe que decide tudo</h5>
+            <p>No proporcional brasileiro, o eleitor vota no <em>candidato</em> — e não apenas no partido. Isso se chama <strong>lista aberta</strong>. As consequências são grandes:</p>
+            <ul>
+              <li>O voto é pessoal: você precisa construir votação própria, não apenas "pegar carona" no partido.</li>
+              <li>O partido é o veículo: sem quociente partidário, nem o candidato mais votado se elege.</li>
+              <li>O eleitor pode votar na legenda (só no partido), e isso ajuda a todos.</li>
+              <li>Candidatos muito votados puxam cadeiras para o partido — e podem levar junto colegas com votação menor.</li>
+            </ul>
+
+            <p>Em lista fechada (não usada no Brasil hoje), o eleitor votaria só no partido e a ordem da lista definiria os eleitos. É por isso que o debate sobre reforma política sempre volta a esse ponto.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Você não está disputando "o voto do eleitor" de forma abstrata: você está disputando espaço dentro de uma lista do seu partido e, ao mesmo tempo, ajudando a inflar o total do partido. São duas competições simultâneas — contra os colegas de chapa e a favor do coletivo.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m8-l1">Marcar como concluída</button>
+            <span class="hint">Lição 1 de 5 · cerca de 70 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 8.2</span>
+            <h3>Quociente eleitoral e quociente partidário</h3>
+            <p class="lede">Duas divisões definem quem se elege. Quem não sabe fazê-las negocia no escuro.</p>
+          </div>
+          <div class="prose">
+            <p>O Código Eleitoral (Lei 4.737/1965) estabelece as duas fórmulas, com a redação atual da Lei 14.211/2021:</p>
+
+            <div class="box deep" style="background:#eef4fa;border-left-color:var(--blue);border-color:#c6d8e8">
+              <h4 style="color:var(--blue)">As duas fórmulas</h4>
+              <p><strong>Quociente Eleitoral (QE)</strong> — art. 106:<br>
+              <code>QE = votos válidos ÷ número de cadeiras</code><br>
+              Despreza-se a fração se for igual ou inferior a meio; se superior a meio, conta como um.</p>
+              <p><strong>Quociente Partidário (QP)</strong> — art. 107:<br>
+              <code>QP = votos válidos do partido ÷ QE</code><br>
+              Despreza-se sempre a fração. O QP é o número de cadeiras que o partido preenche de imediato.</p>
+            </div>
+
+            <p><strong>Votos válidos</strong> são os votos dados a candidatos e a legendas. Brancos e nulos não entram na conta — desde 1997 eles não contam nem para o quociente.</p>
+
+            <p>Há ainda uma <strong>trava individual</strong>: pelo art. 108 (redação da Lei 14.211/2021), só se elege o candidato que tiver obtido pelo menos <strong>10% do quociente eleitoral</strong>. Não basta o partido ter cadeira: o candidato precisa de votação mínima própria.</p>
+
+            <h5>Exemplo completo</h5>
+            <p>Município com <strong>9 cadeiras</strong> e <strong>45.000 votos válidos</strong>:</p>
+            <p><code>QE = 45.000 ÷ 9 = 5.000</code> — e a trava individual é 10% de 5.000 = <strong>500 votos</strong>.</p>
+
+            <table class="tbl">
+              <thead><tr><th>Partido</th><th>Votos</th><th>QP = votos ÷ 5.000</th><th>Cadeiras iniciais</th></tr></thead>
+              <tbody>
+                <tr><td>A</td><td>16.000</td><td>3,2 → 3</td><td>3</td></tr>
+                <tr><td>B</td><td>9.000</td><td>1,8 → 1</td><td>1</td></tr>
+                <tr><td>C</td><td>7.500</td><td>1,5 → 1</td><td>1</td></tr>
+                <tr><td>D</td><td>5.200</td><td>1,04 → 1</td><td>1</td></tr>
+                <tr><td>E</td><td>4.800</td><td>0,96 → 0</td><td>0</td></tr>
+                <tr><td>F</td><td>2.500</td><td>0,5 → 0</td><td>0</td></tr>
+              </tbody>
+            </table>
+
+            <p>Foram preenchidas <strong>6 das 9 cadeiras</strong>. Sobram 3 — e elas não vão para o partido com mais votos: são distribuídas por <strong>maior média</strong>, como você verá na próxima lição.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Note o partido E: teve 4.800 votos, quase o quociente, e elegeu <strong>zero</strong>. Um candidato com 3.000 votos em um partido que não atingiu o QE pode perder para outro com 800 votos em um partido que atingiu. Isso explica por que a escolha do partido é uma decisão estratégica, não apenas ideológica.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m8-l2">Marcar como concluída</button>
+            <span class="hint">Lição 2 de 5 · cerca de 90 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 8.3</span>
+            <h3>Sobras, maior média e o fim das coligações</h3>
+            <p class="lede">São as sobras que decidem as últimas cadeiras — e é nelas que a eleição se ganha ou se perde por pouco.</p>
+          </div>
+          <div class="prose">
+            <p>O art. 109 do Código Eleitoral manda distribuir as cadeiras restantes pela regra da <strong>maior média</strong>:</p>
+            <p><code>média do partido = votos válidos do partido ÷ (cadeiras já obtidas + 1)</code></p>
+            <p>Quem tiver a maior média leva a cadeira. Repete-se a operação para cada cadeira restante. O partido só participa se tiver candidato que atenda à votação nominal mínima de 10% do QE.</p>
+
+            <h5>Continuando o exemplo</h5>
+            <p>Sobraram 3 cadeiras, e as cadeiras atuais são A=3, B=1, C=1, D=1, E=0, F=0. Repare que <strong>todos</strong> os partidos entram na disputa da sobra — inclusive os que não atingiram o quociente:</p>
+            <table class="tbl">
+              <thead><tr><th>Rodada</th><th>Médias (votos ÷ cadeiras+1)</th><th>Quem leva</th></tr></thead>
+              <tbody>
+                <tr><td>1ª sobra</td><td>A: 16.000/4 = 4.000 · B: 9.000/2 = 4.500 · C: 7.500/2 = 3.750 · D: 5.200/2 = 2.600 · <strong>E: 4.800/1 = 4.800</strong></td><td><strong>E</strong> (4.800)</td></tr>
+                <tr><td>2ª sobra</td><td>A: 4.000 · <strong>B: 9.000/2 = 4.500</strong> · C: 3.750 · D: 2.600 · E: 4.800/2 = 2.400</td><td><strong>B</strong> (4.500)</td></tr>
+                <tr><td>3ª sobra</td><td><strong>A: 16.000/4 = 4.000</strong> · B: 9.000/3 = 3.000 · C: 3.750 · D: 2.600 · E: 2.400</td><td><strong>A</strong> (4.000)</td></tr>
+              </tbody>
+            </table>
+            <p>Resultado final: <strong>A = 4 · B = 2 · C = 1 · D = 1 · E = 1</strong> — nove cadeiras.</p>
+
+            <div class="box warn">
+              <h4>O efeito que mais surpreende candidatos</h4>
+              <p>O partido <strong>E</strong> teve 4.800 votos — abaixo do quociente de 5.000 — e <strong>elegeu um vereador</strong>. Por quê? Porque, na primeira sobra, sua média era <code>4.800 ÷ (0 + 1) = 4.800</code>, superior à de todos os partidos que já tinham cadeira.</p>
+              <p>É por isso que "o partido não atingiu o quociente" não significa "não elege ninguém": significa apenas que ele começa a distribuição com zero cadeiras — e essa condição, paradoxalmente, aumenta sua média na sobra.</p>
+            </div>
+
+            <div class="box deep" style="background:#eef4fa;border-left-color:var(--blue);border-color:#c6d8e8">
+              <h4 style="color:var(--blue)">Coligações proporcionais: acabaram</h4>
+              <p>A <strong>Emenda Constitucional 97/2017</strong> vedou as coligações partidárias nas eleições proporcionais, a partir de 2020. Hoje cada partido concorre sozinho — o que tornou o quociente partidário ainda mais decisivo e reduziu a vida dos partidos pequenos.</p>
+              <p>No lugar das coligações, surgiram as <strong>federações partidárias</strong> (Lei 14.208/2021): os partidos se unem por pelo menos quatro anos e atuam como um só nas eleições e na atividade parlamentar.</p>
+            </div>
+
+            <h5>Calculadora: simule o seu município</h5>
+            <p>Informe o número de cadeiras e os votos de cada partido. A calculadora aplica o QE, o QP e a maior média das sobras.</p>
+            <div class="calc">
+              <div class="calc-grid">
+                <label>Cadeiras <input id="calc-cadeiras" type="number" value="9" min="1" max="55"></label>
+                <label>Partido A <input id="calc-a" type="number" value="16000" min="0" step="100"></label>
+                <label>Partido B <input id="calc-b" type="number" value="9000" min="0" step="100"></label>
+                <label>Partido C <input id="calc-c" type="number" value="7500" min="0" step="100"></label>
+                <label>Partido D <input id="calc-d" type="number" value="5200" min="0" step="100"></label>
+                <label>Partido E <input id="calc-e" type="number" value="4800" min="0" step="100"></label>
+              </div>
+              <button class="btn primary" id="calc-rodar" type="button">Calcular</button>
+              <div id="calc-saida" class="calc-out" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Duas leituras estratégicas. Primeira: <strong>a sobra é volátil</strong> — cada cadeira nova muda o divisor do partido e o favorece ou prejudica. Segunda: como a média cai a cada cadeira conquistada, um partido com votação concentrada tende a perder as últimas sobras para partidos com votação mais espalhada.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m8-l3">Marcar como concluída</button>
+            <span class="hint">Lição 3 de 5 · cerca de 100 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 8.4</span>
+            <h3>Calendário, filiação e inelegibilidades</h3>
+            <p class="lede">Nesta matéria, prazo perdido não tem recurso. A candidatura morre antes da campanha.</p>
+          </div>
+          <div class="prose">
+            <h5>Condições de elegibilidade (art. 14, §3º, CF/88)</h5>
+            <ul>
+              <li>Nacionalidade brasileira (ou portuguesa, em condições específicas).</li>
+              <li>Pleno exercício dos direitos políticos.</li>
+              <li>Alistamento eleitoral.</li>
+              <li><strong>Domicílio eleitoral na circunscrição</strong> — pelo menos um ano antes da eleição.</li>
+              <li><strong>Filiação partidária</strong> — pelo menos seis meses antes da eleição.</li>
+              <li><strong>Idade mínima</strong>: 18 anos para vereador.</li>
+            </ul>
+
+            <h5>Datas que você não pode errar</h5>
+            <table class="tbl">
+              <thead><tr><th>Prazo</th><th>O quê</th></tr></thead>
+              <tbody>
+                <tr><td>1 ano antes</td><td>domicílio eleitoral na circunscrição</td></tr>
+                <tr><td>6 meses antes</td><td>filiação partidária</td></tr>
+                <tr><td>março a abril do ano eleitoral</td><td>prazo de desincompatibilização, conforme o cargo</td></tr>
+                <tr><td>abril</td><td><strong>janela partidária</strong>: 30 dias para trocar de partido sem perda de mandato (quem já é eleito)</td></tr>
+                <tr><td>20 de julho a 5 de agosto</td><td>convenções partidárias</td></tr>
+                <tr><td>15 de agosto</td><td>registro de candidaturas</td></tr>
+                <tr><td>16 de agosto</td><td>início da propaganda eleitoral</td></tr>
+                <tr><td>1º domingo de outubro</td><td>1º turno</td></tr>
+                <tr><td>último domingo de outubro</td><td>2º turno, onde houver</td></tr>
+              </tbody>
+            </table>
+
+            <h5>Inelegibilidades</h5>
+            <p>A <strong>Lei Complementar 64/1990</strong> fixa as hipóteses. A <strong>Lei da Ficha Limpa</strong> (LC 135/2010) acrescentou a inelegibilidade por oito anos em casos como condenação por órgão colegiado, demissão do serviço público e rejeição de contas. Há também a <strong>inelegibilidade reflexa</strong> (art. 14, §7º): cônjuge e parentes até segundo grau do prefeito são inelegíveis no território dele, salvo se já titulares de mandato e candidatos à reeleição.</p>
+
+            <p>Quem ocupa cargo público ou comissionado precisa se <strong>desincompatibilizar</strong> — afastar-se dentro do prazo legal. Servidor efetivo tem regras específicas; secretário municipal e dirigente de entidade que recebe verba pública, prazos mais longos.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Faça um calendário próprio, com alarmes, para os três prazos que mais derrubam candidaturas: <strong>filiação (6 meses)</strong>, <strong>domicílio eleitoral (1 ano)</strong> e <strong>desincompatibilização</strong>. Nada disso se resolve no mês da convenção.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m8-l4">Marcar como concluída</button>
+            <span class="hint">Lição 4 de 5 · cerca de 80 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 8.5</span>
+            <h3>Estratégia: quantos votos você precisa</h3>
+            <p class="lede">A conta que todo candidato deveria fazer antes de imprimir o primeiro santinho.</p>
+          </div>
+          <div class="prose">
+            <p>Existem dois pisos distintos, e confundi-los é erro clássico:</p>
+            <ol>
+              <li><strong>Piso individual</strong>: 10% do QE, para o candidato poder ocupar cadeira.</li>
+              <li><strong>Piso partidário</strong>: o partido precisa de votos suficientes para atingir o QE e gerar QP.</li>
+            </ol>
+
+            <h5>A conta da meta pessoal</h5>
+            <p>No exemplo do município com 9 cadeiras e 45.000 votos válidos:</p>
+            <ul>
+              <li><code>QE = 5.000</code></li>
+              <li>Piso individual = <strong>500 votos</strong></li>
+              <li>Para conquistar 1 cadeira em um partido que atinge o QE, você precisa estar entre os primeiros da lista por votação nominal.</li>
+            </ul>
+            <p>Meta realista não é o piso: é o piso <em>com margem</em>. Uma meta de campanha costuma ser <strong>1,5 a 2 vezes o piso individual</strong>, porque a votação dos concorrentes também sobe.</p>
+
+            <h5>Três alavancas que mudam a conta</h5>
+            <ul>
+              <li><strong>Voto de legenda</strong>: quanto mais eleitores votarem só no partido, maior o QP — e mais cadeiras para distribuir entre os candidatos.</li>
+              <li><strong>Puxadores de voto</strong>: um candidato muito votado eleva o QP e pode arrastar colegas. Mas ele também consome sobras e pode "fechar" a lista.</li>
+              <li><strong>Federação partidária</strong>: partidos federados somam votos para o quociente, o que pode salvar um partido pequeno.</li>
+            </ul>
+
+            <h5>Simulação obrigatória</h5>
+            <p>Antes de definir a meta, responda com números do seu município:</p>
+            <table class="tbl">
+              <thead><tr><th>Pergunta</th><th>Onde achar</th></tr></thead>
+              <tbody>
+                <tr><td>Quantas cadeiras a Câmara tem?</td><td>Lei Orgânica</td></tr>
+                <tr><td>Quantos votos válidos na última eleição?</td><td>TSE / TRE</td></tr>
+                <tr><td>Qual foi o QE da última eleição?</td><td>calcule: válidos ÷ cadeiras</td></tr>
+                <tr><td>Quantos votos teve o último eleito da sua cidade?</td><td>TSE</td></tr>
+                <tr><td>Qual a votação do seu partido?</td><td>TSE</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Campanha sem meta numérica é campanha de sensação. Com a calculadora da Lição 8.3 e os dados do TSE, você define <strong>quantos votos, em quais bairros, com qual partido</strong> — e passa a medir a campanha por realidade, não por esperança.</p>
+          </div>
+          <div class="box deep" style="background:linear-gradient(180deg,#f7f5ee,#f1ede0)">
+            <h4>Resumo do Módulo 8</h4>
+            <ol>
+              <li>Prefeito é majoritário; vereador é proporcional de lista aberta.</li>
+              <li>QE = votos válidos ÷ cadeiras. QP = votos do partido ÷ QE.</li>
+              <li>Candidato precisa de 10% do QE para se eleger.</li>
+              <li>Sobras vão por maior média: votos ÷ (cadeiras + 1).</li>
+              <li>Coligações proporcionais estão vedadas desde 2020 (EC 97/2017).</li>
+              <li>Filiação: 6 meses. Domicílio eleitoral: 1 ano.</li>
+              <li>Meta de votos é cálculo, não intuição.</li>
+            </ol>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m8-l5">Marcar como concluída</button>
+            <span class="hint">Lição 5 de 5 · cerca de 80 minutos</span>
+          </div>
+        </article>
+
+        <div class="quiz" id="quiz-m8"></div>
+      </div>
+    </section>
+
+    <!-- ================= MODULO 12 ================= -->
+    <section class="view" id="view-m12">
+      <div class="wrap">
+        <div class="section">
+          <h2><span class="num">Módulo 12 · 7 horas</span>Câmara Municipal e processo legislativo</h2>
+          <p class="sub">O regimento interno é o manual de armas do vereador. Quem o domina controla pauta, prazo e resultado.</p>
+        </div>
+
+        <div class="box deep" style="margin-top:0">
+          <h4>Objetivos do módulo</h4>
+          <p>Ao final, você será capaz de: <strong>(1)</strong> descrever a estrutura da Câmara e o papel de cada órgão; <strong>(2)</strong> identificar a espécie normativa adequada para cada proposta; <strong>(3)</strong> reconhecer iniciativa reservada e vício de iniciativa; <strong>(4)</strong> acompanhar a tramitação e os quóruns; <strong>(5)</strong> redigir um projeto de lei completo.</p>
+        </div>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 12.1</span>
+            <h3>A Câmara por dentro</h3>
+            <p class="lede">Antes de legislar, é preciso saber onde ficam as alavancas.</p>
+          </div>
+          <div class="prose">
+            <h5>Composição</h5>
+            <p>A Câmara é composta por vereadores eleitos pelo sistema proporcional, em número proporcional à população (mínimo 9, máximo 55, art. 29, IV, da CF/88). Cada legislatura dura quatro anos, e a Mesa Diretora é eleita pelos próprios pares.</p>
+
+            <table class="tbl">
+              <thead><tr><th>Órgão</th><th>Função</th><th>Por que importa</th></tr></thead>
+              <tbody>
+                <tr><td>Plenário</td><td>deliberação final de todas as matérias</td><td>é onde o voto decide</td></tr>
+                <tr><td>Mesa Diretora</td><td>presidência, vice-presidências e secretarias</td><td>define pauta e ordem dos trabalhos</td></tr>
+                <tr><td>Comissões permanentes</td><td>análise técnica por tema (Justiça, Finanças, Obras…)</td><td>é onde o projeto morre ou amadurece</td></tr>
+                <tr><td>Comissões temporárias</td><td>assuntos específicos, inclusive CPI</td><td>instrumento de investigação</td></tr>
+                <tr><td>Procuradoria / assessoria</td><td>apoio jurídico e técnico</td><td>evita projeto inconstitucional</td></tr>
+              </tbody>
+            </table>
+
+            <h5>Sessões</h5>
+            <ul>
+              <li><strong>Ordinárias</strong>: as previstas no regimento, com pauta definida.</li>
+              <li><strong>Extraordinárias</strong>: convocadas fora do horário normal, para matéria urgente.</li>
+              <li><strong>Solenes</strong>: homenagens e eventos, sem deliberação.</li>
+            </ul>
+
+            <p>O <strong>Regimento Interno</strong> é a lei que organiza tudo isso: número de comissões, prazos de parecer, quóruns, ordem de votação. É o documento mais importante da Câmara — mais, na prática, do que a própria Lei Orgânica para o dia a dia do mandato.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>No primeiro mês, leia o Regimento Interno duas vezes: uma para entender o fluxo, outra para marcar os prazos. E descubra quem preside as comissões que interessam às suas bandeiras — a presidência de comissão vale mais, politicamente, do que muitos discursos em plenário.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m12-l1">Marcar como concluída</button>
+            <span class="hint">Lição 1 de 5 · cerca de 70 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 12.2</span>
+            <h3>Espécies normativas e iniciativa</h3>
+            <p class="lede">Escolher o instrumento errado mata a proposta antes da votação.</p>
+          </div>
+          <div class="prose">
+            <h5>As normas que a Câmara produz</h5>
+            <table class="tbl">
+              <thead><tr><th>Espécie</th><th>Para quê</th><th>Quórum</th></tr></thead>
+              <tbody>
+                <tr><td>Lei ordinária</td><td>regra geral, qualquer matéria não reservada</td><td>maioria simples</td></tr>
+                <tr><td>Lei complementar</td><td>matérias que a Lei Orgânica exige quórum qualificado</td><td>maioria absoluta</td></tr>
+                <tr><td>Emenda à Lei Orgânica</td><td>alterar a "constituição" municipal</td><td>2/3 dos membros</td></tr>
+                <tr><td>Decreto legislativo</td><td>matéria de competência exclusiva da Câmara (ex.: julgar contas do prefeito)</td><td>conforme regimento</td></tr>
+                <tr><td>Resolução</td><td>assuntos internos da Câmara (regimento, Mesa, comissões)</td><td>conforme regimento</td></tr>
+              </tbody>
+            </table>
+
+            <h5>Quem pode propor</h5>
+            <ul>
+              <li><strong>Vereador</strong> — a regra geral; é a sua principal ferramenta.</li>
+              <li><strong>Comissão</strong> — projetos de autoria coletiva.</li>
+              <li><strong>Prefeito</strong> — matérias de organização administrativa.</li>
+              <li><strong>Mesas</strong> e <strong>cidadãos</strong> (iniciativa popular, quando a Lei Orgânica prevê).</li>
+            </ul>
+
+            <h5>Iniciativa reservada: a armadilha mais comum</h5>
+            <p>Certas matérias são de iniciativa <strong>exclusiva do prefeito</strong>. Tipicamente: criação e extinção de cargos, aumento de remuneração de servidores, organização administrativa, regime jurídico do funcionalismo e o projeto de orçamento. Se um vereador apresenta projeto nessas áreas, ele é <strong>inconstitucional por vício de iniciativa</strong> — não importa quão boa seja a ideia.</p>
+
+            <p>Regra prática: antes de protocolar, pergunte à procuradoria da Câmara. Um parecer contrário antes é gratuito; uma lei derrubada depois custa o mandato inteiro.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Se a sua proposta trata de serviço público que depende de estrutura do Executivo, o caminho mais eficiente não é projeto de lei: é <strong>indicação</strong> ao prefeito ou <strong>emenda ao orçamento</strong>. Projeto de lei serve para normas gerais e permanentes; a indicação serve para pedir execução.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m12-l2">Marcar como concluída</button>
+            <span class="hint">Lição 2 de 5 · cerca de 80 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 12.3</span>
+            <h3>Tramitação, quóruns, sanção e veto</h3>
+            <p class="lede">Um projeto não morre só na votação: morre no prazo, na comissão e no veto.</p>
+          </div>
+          <div class="prose">
+            <h5>O caminho de um projeto</h5>
+            <ol>
+              <li><strong>Protocolo</strong> e leitura no expediente.</li>
+              <li><strong>Despacho às comissões</strong> (de mérito e de constitucionalidade).</li>
+              <li><strong>Pareceres</strong> dentro do prazo regimental.</li>
+              <li><strong>Inclusão na ordem do dia</strong> pelo presidente.</li>
+              <li><strong>Discussão e votação</strong> em plenário.</li>
+              <li><strong>Sanção ou veto</strong> pelo prefeito.</li>
+              <li><strong>Promulgação e publicação</strong>.</li>
+            </ol>
+
+            <h5>Quóruns — não confunda</h5>
+            <table class="tbl">
+              <thead><tr><th>Quórum</th><th>Significa</th><th>Exemplo</th></tr></thead>
+              <tbody>
+                <tr><td>Maioria simples</td><td>maioria dos <em>presentes</em></td><td>lei ordinária</td></tr>
+                <tr><td>Maioria absoluta</td><td>maioria dos <em>membros</em> da Casa</td><td>lei complementar, derrubada de veto</td></tr>
+                <tr><td>Dois terços</td><td>quórum qualificado</td><td>emenda à Lei Orgânica</td></tr>
+              </tbody>
+            </table>
+            <p>Numa Câmara de 9 vereadores: maioria simples pode ser 5 presentes e 3 favoráveis; maioria absoluta exige 5 favoráveis do total; dois terços exigem 6.</p>
+
+            <h5>Sanção e veto</h5>
+            <ul>
+              <li><strong>Sanção</strong>: concordância do prefeito. Pode ser expressa ou tácita (decorrido o prazo sem veto).</li>
+              <li><strong>Veto</strong>: total ou parcial, sempre com <strong>motivação</strong> — jurídica (inconstitucionalidade) ou política (contrariedade ao interesse público).</li>
+              <li><strong>Derrubada do veto</strong>: a Câmara aprecia em votação única, por maioria absoluta, e o projeto segue para promulgação.</li>
+              <li>Veto parcial não pode atingir apenas palavras isoladas, alterando o sentido da norma.</li>
+            </ul>
+
+            <h5>Urgência</h5>
+            <p>O regime de urgência abrevia prazos de comissão e permite votação imediata. É instrumento poderoso — e por isso mesmo, objeto de disputa política. Quem controla a pauta controla a urgência.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Acompanhe seus projetos por número e data. A pergunta que constrange e funciona é: <em>"qual o prazo regimental de parecer e em que comissão está?"</em>. Projeto esquecido em comissão é derrota silenciosa.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m12-l3">Marcar como concluída</button>
+            <span class="hint">Lição 3 de 5 · cerca de 90 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 12.4</span>
+            <h3>Os instrumentos do vereador</h3>
+            <p class="lede">Nem tudo se resolve com projeto de lei. O mandato eficaz usa o instrumento certo para cada objetivo.</p>
+          </div>
+          <div class="prose">
+            <table class="tbl">
+              <thead><tr><th>Instrumento</th><th>Serve para</th><th>Efeito jurídico</th></tr></thead>
+              <tbody>
+                <tr><td>Indicação</td><td>sugerir obra ou serviço ao Executivo</td><td>não vincula</td></tr>
+                <tr><td>Requerimento de informação</td><td>obter documentos e dados</td><td>obriga resposta, sob pena de responsabilização</td></tr>
+                <tr><td>Requerimento de audiência pública</td><td>debater tema com a sociedade</td><td>convoca o debate</td></tr>
+                <tr><td>Moção</td><td>manifestação de apoio, repúdio ou pesar</td><td>posição política da Casa</td></tr>
+                <tr><td>Projeto de lei / resolução</td><td>criar norma</td><td>altera o ordenamento</td></tr>
+                <tr><td>Emenda ao orçamento</td><td>destinar verba</td><td>altera a LOA, se aprovada</td></tr>
+                <tr><td>CPI</td><td>investigar fato determinado</td><td>poderes de investigação, com limites</td></tr>
+              </tbody>
+            </table>
+
+            <h5>CPI municipal: poderes e limites</h5>
+            <p>A comissão parlamentar de inquérito tem poderes próprios de investigação: ouvir testemunhas, requisitar documentos, determinar diligências. Limites importantes:</p>
+            <ul>
+              <li>Precisa de <strong>fato determinado</strong> e prazo certo.</li>
+              <li>Não pode julgar — investiga e encaminha ao Ministério Público.</li>
+              <li>Não pode decretar prisão, busca domiciliar ou interceptação sem autorização judicial.</li>
+              <li>O quórum e a forma de criação estão na Lei Orgânica e no Regimento.</li>
+            </ul>
+
+            <h5>Perguntas que rendem documento</h5>
+            <p>Requerimento de informação eficaz tem quatro elementos: <strong>fato</strong> (o que aconteceu), <strong>documento</strong> (o que quer ver), <strong>fundamento</strong> (dispositivo legal) e <strong>prazo</strong>. Sem os quatro, é pedido genérico — e pedido genérico recebe resposta genérica.</p>
+          </div>
+          <div class="box vereador">
+            <h4>Conexão com o mandato</h4>
+            <p>Distribua seus instrumentos ao longo do mandato: <strong>indicações</strong> para demandas de bairro, <strong>requerimentos</strong> para fiscalização, <strong>projetos</strong> para normas permanentes, <strong>emendas</strong> para dinheiro. Um mandato que só faz indicação parece ativo e não entrega estrutura; um que só faz projeto fica distante da rua.</p>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m12-l4">Marcar como concluída</button>
+            <span class="hint">Lição 4 de 5 · cerca de 80 minutos</span>
+          </div>
+        </article>
+
+        <article class="lesson">
+          <div class="lesson-head">
+            <span class="tag">Lição 12.5</span>
+            <h3>Como escrever um projeto de lei que passa</h3>
+            <p class="lede">Boa intenção não passa na comissão de constituição e justiça. Texto bem feito passa.</p>
+          </div>
+          <div class="prose">
+            <h5>Estrutura de um projeto</h5>
+            <div class="box deep" style="background:#fff;border-color:var(--line)">
+              <p><strong>1. Ementa</strong> — resumo da matéria, em uma linha.<br>
+              <em>"Dispõe sobre a criação do programa municipal de hortas comunitárias."</em></p>
+              <p><strong>2. Preâmbulo</strong> — "A Câmara Municipal de [município] decreta e eu sanciono a seguinte Lei:"</p>
+              <p><strong>3. Articulado</strong> — art. 1º (objeto), art. 2º (definições), art. 3º (regras), … art. final (vigência).</p>
+              <p><strong>4. Justificativa</strong> — por que a lei é necessária, qual problema resolve, qual a base legal, qual o custo estimado.</p>
+            </div>
+
+            <h5>Checklist antes de protocolar</h5>
+            <ul>
+              <li><strong>Competência</strong>: é assunto de interesse local? (art. 30 da CF/88)</li>
+              <li><strong>Iniciativa</strong>: não é matéria reservada ao prefeito?</li>
+              <li><strong>Constitucionalidade</strong>: não viola direito fundamental nem competência da União/Estado?</li>
+              <li><strong>Impacto orçamentário</strong>: cria despesa sem previsão? (isso é vício grave)</li>
+              <li><strong>Técnica</strong>: artigos numerados, linguagem clara, sem repetição.</li>
+              <li><strong>Vigência</strong>: diz quando começa a valer?</li>
+            </ul>
+
+            <h5>Os quatro erros que mais derrubam projetos</h5>
+            <ol>
+              <li><strong>Vício de iniciativa</strong> — vereador propondo o que só o prefeito pode propor.</li>
+              <li><strong>Despesa sem fonte</strong> — criar programa sem previsão orçamentária.</li>
+              <li><strong>Ementa genérica</strong> — "dispõe sobre melhorias na saúde"; ninguém sabe o que é.</li>
+              <li><strong>Lei que não é lei</strong> — determinar execução de obra por lei, quando o instrumento correto é indicação ou emenda orçamentária.</li>
+            </ol>
+          </div>
+          <div class="box vereador">
+            <h4>Entrega do Módulo 12</h4>
+            <p>Escreva um projeto de lei completo — ementa, preâmbulo, articulado e justificativa — sobre um problema real do seu município. Antes de protocolar de verdade, peça parecer à procuradoria da Câmara: é gratuito e evita o constrangimento de um projeto inconstitucional.</p>
+          </div>
+          <div class="box deep" style="background:linear-gradient(180deg,#f7f5ee,#f1ede0)">
+            <h4>Resumo do Módulo 12</h4>
+            <ol>
+              <li>Mesa, comissões e plenário: cada um tem uma função no fluxo.</li>
+              <li>O Regimento Interno é o manual operacional do mandato.</li>
+              <li>Espécie normativa errada e iniciativa reservada são os erros fatais.</li>
+              <li>Maioria simples ≠ absoluta ≠ dois terços.</li>
+              <li>Veto é motivado e pode ser derrubado por maioria absoluta.</li>
+              <li>Indicação não vincula; requerimento de informação obriga.</li>
+              <li>Projeto bom: competência, iniciativa, técnica, vigência e custo.</li>
+            </ol>
+          </div>
+          <div class="lesson-foot">
+            <button class="done" data-item="m12-l5">Marcar como concluída</button>
+            <span class="hint">Lição 5 de 5 · cerca de 90 minutos</span>
+          </div>
+        </article>
+
+        <div class="quiz" id="quiz-m12"></div>
       </div>
     </section>
 
@@ -2382,13 +2930,215 @@ QUIZ.m18=[
   }
 ];
 
+QUIZ.m8=[
+  {
+    q:"O cargo de vereador é disputado em qual sistema eleitoral?",
+    options:["majoritário, com segundo turno","proporcional, de lista aberta","proporcional, de lista fechada","misto, como na Alemanha"],
+    answer:1,
+    why:"Vereadores, deputados estaduais e federais são eleitos pelo sistema proporcional. No Brasil, a lista é aberta: o eleitor vota no candidato, e não apenas no partido. O prefeito é eleito pelo sistema majoritário."
+  },
+  {
+    q:"O quociente eleitoral (QE) é calculado dividindo-se:",
+    options:["o número de eleitores pelo de candidatos","os votos válidos pelo número de cadeiras a preencher","os votos do partido pelo número de cadeiras","os votos nulos pelo total de comparecimento"],
+    answer:1,
+    why:"Art. 106 do Código Eleitoral: QE = votos válidos ÷ lugares a preencher. Despreza-se a fração igual ou inferior a meio; se superior a meio, conta como um."
+  },
+  {
+    q:"Sobre os votos brancos e nulos no cálculo do quociente eleitoral, é correto afirmar:",
+    options:["somam-se aos válidos","não entram na conta dos votos válidos","anulam a eleição se passarem de 50%","contam apenas para a legenda"],
+    answer:1,
+    why:"Votos válidos são apenas os dados a candidatos e a legendas. Brancos e nulos não entram no cálculo do QE — desde 1997 não há mais a previsão de computá-los para o quociente."
+  },
+  {
+    q:"O quociente partidário (QP) corresponde a:",
+    options:["votos do partido ÷ quociente eleitoral, desprezada a fração","votos do partido ÷ número de cadeiras","número de candidatos do partido","votos do candidato mais votado ÷ QE"],
+    answer:0,
+    why:"Art. 107 do Código Eleitoral (redação da Lei 14.211/2021): QP = votos válidos do partido ÷ QE, desprezada a fração. O QP indica quantas cadeiras o partido preenche de imediato."
+  },
+  {
+    q:"A 'trava individual' criada pela Lei 13.165/2015 e mantida pela Lei 14.211/2021 exige que o candidato tenha, no mínimo:",
+    options:["5% do quociente eleitoral","10% do quociente eleitoral","50% do quociente partidário","20% da votação do partido"],
+    answer:1,
+    why:"Art. 108 do Código Eleitoral: só se elege o candidato que obtiver votos iguais ou superiores a 10% do quociente eleitoral. Não basta o partido ter cadeira — o candidato precisa de votação própria mínima."
+  },
+  {
+    q:"As cadeiras não preenchidas pelos quocientes partidários são distribuídas:",
+    options:["por sorteio entre os partidos","pela regra da maior média","para o partido com mais candidatos","por decisão do presidente da Câmara"],
+    answer:1,
+    why:"Art. 109 do Código Eleitoral: distribuição pela maior média — divide-se os votos válidos do partido pelo número de cadeiras obtidas mais um; quem tiver a maior média leva a cadeira, repetindo-se a operação."
+  },
+  {
+    q:"Num município com 9 cadeiras e 45.000 votos válidos (QE = 5.000), o partido B teve 9.000 votos e já tem 1 cadeira. Qual é a sua média para a disputa das sobras?",
+    options:["9.000","4.500","3.000","1.800"],
+    answer:1,
+    why:"Média = votos ÷ (cadeiras + 1) = 9.000 ÷ 2 = 4.500. No exemplo da lição, essa média garantiu ao partido B a segunda sobra — a primeira foi para o partido E (4.800 ÷ 1 = 4.800), que não havia atingido o quociente."
+  },
+  {
+    q:"Sobre as coligações partidárias nas eleições proporcionais, é correto afirmar:",
+    options:["são livres em todos os cargos","foram vedadas pela EC 97/2017, a partir de 2020","são obrigatórias para partidos pequenos","aplicam-se apenas a municípios com mais de 200 mil eleitores"],
+    answer:1,
+    why:"A Emenda Constitucional 97/2017 vedou as coligações nas eleições proporcionais, valendo a partir das eleições de 2020. No lugar, surgiram as federações partidárias (Lei 14.208/2021)."
+  },
+  {
+    q:"A filiação partidária, como condição de elegibilidade, deve ocorrer pelo menos:",
+    options:["30 dias antes da eleição","3 meses antes","6 meses antes","1 ano antes"],
+    answer:2,
+    why:"Art. 14, §3º, V, da CF/88: filiação partidária pelo menos seis meses antes da eleição. O domicílio eleitoral na circunscrição exige prazo maior: um ano."
+  },
+  {
+    q:"O domicílio eleitoral na circunscrição do município deve ser comprovado:",
+    options:["1 ano antes da eleição","6 meses antes","3 meses antes","na data do registro da candidatura"],
+    answer:0,
+    why:"Art. 14, §3º, IV, da CF/88: domicílio eleitoral na circunscrição por pelo menos um ano antes da eleição. É um dos prazos que mais eliminam candidaturas por descuido."
+  },
+  {
+    q:"A 'janela partidária' permite:",
+    options:["mudar de partido em qualquer momento","trocar de partido, sem perda de mandato, em prazo definido no ano eleitoral","criar um novo partido em 30 dias","candidatar-se em dois municípios"],
+    answer:1,
+    why:"Instituída pela EC 91/2016, a janela abre 30 dias no ano eleitoral (antes do prazo de filiação) para que quem já detém mandato troque de partido sem incorrer em infidelidade partidária."
+  },
+  {
+    q:"Há segundo turno nas eleições municipais quando o município tem:",
+    options:["mais de 200 mil habitantes","mais de 200 mil eleitores","mais de 100 mil habitantes","mais de 500 mil eleitores"],
+    answer:1,
+    why:"Art. 29, II, da CF/88: o critério é o eleitorado, não a população. Municípios com mais de 200 mil eleitores têm segundo turno."
+  },
+  {
+    q:"O número de vereadores é fixado:",
+    options:["em 9 para todos os municípios","proporcionalmente à população, entre 9 e 55","pelo prefeito, a cada ano","pelo Tribunal Regional Eleitoral"],
+    answer:1,
+    why:"Art. 29, IV, da CF/88: mínimo de 9 e máximo de 55, em proporção à população. O número de cadeiras define o quociente eleitoral e, portanto, quantos votos você precisa."
+  },
+  {
+    q:"O 'voto de legenda' é aquele em que o eleitor:",
+    options:["vota em branco para protestar","vota apenas no partido, sem indicar candidato","anula o voto","vota em dois candidatos"],
+    answer:1,
+    why:"No voto de legenda o eleitor digita apenas o número do partido. Esses votos contam para o quociente partidário e ajudam todos os candidatos da legenda — mas não elegem ninguém diretamente."
+  },
+  {
+    q:"Um candidato muito votado, que eleva o quociente partidário do seu partido, é chamado de:",
+    options:["suplente","puxador de voto","líder de bancada","relator"],
+    answer:1,
+    why:"O 'puxador de voto' aumenta o QP e pode arrastar colegas menos votados para a Câmara. Mas também consome as sobras, o que pode fechar a lista e prejudicar outros candidatos do mesmo partido."
+  },
+  {
+    q:"Um partido que não atingiu o quociente eleitoral pode eleger vereador?",
+    options:["Não, em nenhuma hipótese","Sim, por meio da distribuição das sobras por maior média, desde que tenha candidato com 10% do QE","Sim, automaticamente, pela votação total","Só se tiver coligação com outro partido"],
+    answer:1,
+    why:"Como ele começa a distribuição com zero cadeiras, sua média na sobra é votos ÷ (0+1) — ou seja, o total de votos. Isso pode superar a média dos partidos que já conquistaram cadeiras. No exemplo da lição, o partido E (4.800 votos) elegeu assim, apesar de o QE ser 5.000."
+  }
+];
+
+QUIZ.m12=[
+  {
+    q:"O Regimento Interno da Câmara Municipal serve para:",
+    options:["substituir a Lei Orgânica","organizar o funcionamento interno: comissões, prazos, quóruns e ordem dos trabalhos","definir o orçamento do município","regular as eleições municipais"],
+    answer:1,
+    why:"O Regimento Interno disciplina a vida interna da Câmara: sessões, comissões, prazos de parecer, quóruns e tramitação. É o documento operacional mais importante para o dia a dia do mandato."
+  },
+  {
+    q:"A Mesa Diretora da Câmara é:",
+    options:["nomeada pelo prefeito","eleita pelos próprios vereadores","indicada pelo partido do prefeito","escolhida pelo Tribunal de Contas"],
+    answer:1,
+    why:"A Mesa é eleita pelos pares e conduz os trabalhos legislativos — presidência, vice-presidências e secretarias. Quem preside define a pauta e a ordem dos trabalhos: é poder real."
+  },
+  {
+    q:"As comissões permanentes têm como função principal:",
+    options:["julgar crimes de responsabilidade","analisar tecnicamente as matérias por tema antes do plenário","administrar o orçamento da Câmara","convocar o prefeito"],
+    answer:1,
+    why:"Comissões permanentes (Justiça, Finanças, Obras…) fazem a análise de mérito e de constitucionalidade. É nelas que o projeto amadurece ou morre — o plenário costuma apenas referendar."
+  },
+  {
+    q:"A lei complementar municipal exige qual quórum de aprovação?",
+    options:["maioria simples dos presentes","maioria absoluta dos membros","dois terços dos membros","unanimidade"],
+    answer:1,
+    why:"Lei complementar exige maioria absoluta — mais da metade de todos os membros da Casa, não apenas dos presentes. O mesmo quórum vale para derrubar veto."
+  },
+  {
+    q:"A emenda à Lei Orgânica municipal é aprovada por:",
+    options:["maioria simples","maioria absoluta","dois terços dos membros","decisão do prefeito"],
+    answer:2,
+    why:"A Lei Orgânica é a 'constituição' do município e, por isso, exige quórum qualificado: dois terços dos membros da Câmara."
+  },
+  {
+    q:"O decreto legislativo é o instrumento adequado para:",
+    options:["criar cargos públicos","matéria de competência exclusiva da Câmara, como julgar as contas do prefeito","alterar o orçamento","regular o funcionalismo"],
+    answer:1,
+    why:"O decreto legislativo trata de matérias de competência exclusiva da Câmara e não depende de sanção do prefeito. O exemplo clássico é o julgamento das contas do Executivo."
+  },
+  {
+    q:"A resolução da Câmara serve, tipicamente, para:",
+    options:["assuntos internos da Casa, como o Regimento e a Mesa","criar tributos municipais","aprovar o plano diretor","autorizar operações de crédito"],
+    answer:0,
+    why:"Resolução é o instrumento dos assuntos internos da Câmara: Regimento Interno, organização da Mesa, comissões e estrutura administrativa da Casa."
+  },
+  {
+    q:"Qual matéria é tipicamente de iniciativa reservada ao prefeito?",
+    options:["denominação de logradouro público","criação e extinção de cargos públicos","instituição de homenagem","requerimento de informação"],
+    answer:1,
+    why:"Criação de cargos, aumento de remuneração de servidores, organização administrativa e projeto de orçamento são matérias de iniciativa privativa do prefeito. Vereador que propõe isso comete vício de iniciativa."
+  },
+  {
+    q:"Um projeto de lei de vereador que trata de matéria de iniciativa exclusiva do prefeito é:",
+    options:["aprovado normalmente","inconstitucional por vício de iniciativa","convertido em indicação","válido se houver urgência"],
+    answer:1,
+    why:"O vício de iniciativa é insanável: a lei nasce inconstitucional, ainda que o conteúdo seja bom e a votação unânime. Por isso a consulta à procuradoria antes do protocolo é indispensável."
+  },
+  {
+    q:"Numa Câmara de 9 vereadores, a maioria simples corresponde a:",
+    options:["5 favoráveis, sempre","maioria dos presentes, desde que haja quórum","6 favoráveis","todos os membros"],
+    answer:1,
+    why:"Maioria simples é a maioria dos presentes na votação, respeitado o quórum de abertura. Com 5 presentes, 3 favoráveis bastam. Já a maioria absoluta exige 5 dos 9 membros."
+  },
+  {
+    q:"Numa Câmara de 9 vereadores, a maioria absoluta exige:",
+    options:["3 votos","5 votos","6 votos","9 votos"],
+    answer:1,
+    why:"Maioria absoluta é mais da metade do total de membros: em 9 vereadores, são necessários 5 votos favoráveis, independentemente de quantos estejam presentes."
+  },
+  {
+    q:"Sobre o veto do prefeito a projeto de lei, é correto afirmar:",
+    options:["é sempre total e imotivado","pode ser total ou parcial, sempre motivado","depende de aprovação da Câmara para valer","é automático em matéria orçamentária"],
+    answer:1,
+    why:"O veto pode ser total ou parcial e deve ser sempre motivado — por inconstitucionalidade (razão jurídica) ou por contrariedade ao interesse público (razão política). Veto imotivado é inválido."
+  },
+  {
+    q:"A derrubada do veto pelo Legislativo exige, em regra:",
+    options:["maioria simples","maioria absoluta dos membros","dois terços","nova eleição"],
+    answer:1,
+    why:"A Câmara aprecia o veto em votação única e o rejeita por maioria absoluta. Rejeitado o veto, o projeto segue para promulgação."
+  },
+  {
+    q:"A indicação de vereador ao prefeito, pedindo obra ou serviço:",
+    options:["obriga o Executivo a executar","não vincula juridicamente: é sugestão formal","equivale a emenda orçamentária","cria despesa automaticamente"],
+    answer:1,
+    why:"A indicação é instrumento político, não normativo. Quem cria obrigação orçamentária é a emenda à LOA ou a previsão legal. Tratar a indicação como entrega é o erro mais comum do primeiro mandato."
+  },
+  {
+    q:"O requerimento de informação dirigido ao Executivo:",
+    options:["pode ser ignorado","obriga resposta, sob pena de responsabilização do agente","só vale em ano eleitoral","depende de autorização do prefeito"],
+    answer:1,
+    why:"O requerimento de informação é instrumento de fiscalização: o Executivo deve responder no prazo legal, e a recusa pode configurar infração político-administrativa."
+  },
+  {
+    q:"Sobre a CPI municipal, é correto afirmar que:",
+    options:["pode decretar prisão e busca domiciliar","investiga fato determinado e encaminha conclusões ao Ministério Público, sem julgar","substitui o Poder Judiciário","dispensa prazo e objeto definidos"],
+    answer:1,
+    why:"A CPI tem poderes de investigação (ouvir testemunhas, requisitar documentos), mas não julga nem decreta medidas privativas de liberdade. Precisa de fato determinado e prazo, e encaminha o relatório ao Ministério Público."
+  }
+];
+
 /* ============ PROGRESS ============ */
 const KEY='cpp-vereador-v1';
 const ITEMS=['m1-l1','m1-l2','m1-l3','m1-l4','m1-quiz',
+             'm8-l1','m8-l2','m8-l3','m8-l4','m8-l5','m8-quiz',
+             'm12-l1','m12-l2','m12-l3','m12-l4','m12-l5','m12-quiz',
              'm17-l1','m17-l2','m17-l3','m17-l4','m17-l5','m17-quiz',
              'm18-l1','m18-l2','m18-l3','m18-l4','m18-quiz'];
 const QUIZ_TITLES={
   m1:'Quiz do Módulo 1 — Fundamentos',
+  m8:'Quiz do Módulo 8 — Sistema eleitoral',
+  m12:'Quiz do Módulo 12 — Câmara e processo legislativo',
   m17:'Quiz do Módulo 17 — Administração Pública',
   m18:'Quiz do Módulo 18 — Regime dos mandatos'
 };
@@ -2643,10 +3393,60 @@ function initExercicios(){
   });
 }
 
+/* ============ CALCULADORA ELEITORAL ============ */
+function initCalc(){
+  const btn=document.getElementById('calc-rodar');
+  if(!btn)return;
+  btn.addEventListener('click',()=>{
+    const out=document.getElementById('calc-saida');
+    const cadeiras=parseInt(document.getElementById('calc-cadeiras').value,10);
+    const chaves=['a','b','c','d','e'];
+    const dados=chaves.map(k=>({
+      nome:'Partido '+k.toUpperCase(),
+      votos:parseInt(document.getElementById('calc-'+k).value,10)||0
+    }));
+    if(!cadeiras||cadeiras<1){out.innerHTML='<p class="erro">Informe um número de cadeiras válido.</p>';return}
+    const validos=dados.reduce((s,d)=>s+d.votos,0);
+    if(validos<=0){out.innerHTML='<p class="erro">Informe os votos de pelo menos um partido.</p>';return}
+    const bruto=validos/cadeiras;
+    const fracao=bruto-Math.floor(bruto);
+    const QE=fracao>0.5?Math.floor(bruto)+1:Math.floor(bruto);
+    if(QE<=0){out.innerHTML='<p class="erro">Votos insuficientes para formar quociente eleitoral.</p>';return}
+    const trava=QE*0.1;
+    dados.forEach(d=>{d.qp=Math.floor(d.votos/QE);d.cadeiras=d.qp});
+    let alocadas=dados.reduce((s,d)=>s+d.cadeiras,0);
+    const sobras=[];
+    let guarda=0;
+    while(alocadas<cadeiras&&guarda<300){
+      let melhor=null,media=-1;
+      dados.forEach(d=>{
+        const m=d.votos/(d.cadeiras+1);
+        if(m>media){media=m;melhor=d}
+      });
+      if(!melhor)break;
+      melhor.cadeiras++;alocadas++;guarda++;
+      sobras.push(melhor.nome+' (média '+Math.round(media).toLocaleString('pt-BR')+')');
+    }
+    let html='<p><span class="destaque">QE = '+QE.toLocaleString('pt-BR')+'</span> · trava individual (10% do QE) = <span class="destaque">'+Math.round(trava).toLocaleString('pt-BR')+'</span> votos</p>';
+    html+='<table><thead><tr><th>Partido</th><th>Votos</th><th>QP</th><th>Cadeiras</th></tr></thead><tbody>';
+    dados.forEach(d=>{
+      html+='<tr><td>'+d.nome+'</td><td>'+d.votos.toLocaleString('pt-BR')+'</td><td>'+d.qp+'</td><td>'+d.cadeiras+'</td></tr>';
+    });
+    html+='</tbody></table>';
+    if(sobras.length)html+='<p style="margin-top:12px">Sobras por maior média: '+sobras.join(' → ')+'</p>';
+    html+='<p style="margin-top:8px">Cadeiras preenchidas: <span class="destaque">'+alocadas+' de '+cadeiras+'</span></p>';
+    html+='<p style="margin-top:6px;font-size:.8rem;color:var(--mut)">Simulação simplificada: não verifica a votação nominal individual de cada candidato (10% do QE) nem federações.</p>';
+    out.innerHTML=html;
+  });
+}
+
 /* ============ INIT ============ */
 paintProgress();
 initExercicios();
+initCalc();
 renderQuiz('m1','quiz-m1');
+renderQuiz('m8','quiz-m8');
+renderQuiz('m12','quiz-m12');
 renderQuiz('m17','quiz-m17');
 renderQuiz('m18','quiz-m18');
 route();

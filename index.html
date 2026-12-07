@@ -333,6 +333,39 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 .read.borrow{color:#6b4ea8;border-color:rgba(107,78,168,.45)}
 .read.borrow:hover{background:#6b4ea8;color:#fff;border-color:#6b4ea8}
 
+/* botao que abre o modal de leitura */
+.read-open{display:inline-block;margin-left:7px;cursor:pointer;font-family:var(--mono);font-size:.6rem;
+  letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--green);background:#fff;
+  border:1px solid rgba(11,107,79,.45);border-radius:5px;padding:2px 8px;vertical-align:middle;transition:.14s}
+.read-open:hover{background:var(--green);color:#fff;border-color:var(--green)}
+
+/* modal de leitura bilingue */
+.modal{position:fixed;inset:0;z-index:200;display:none;background:rgba(8,18,28,.78);padding:18px;overflow-y:auto}
+.modal.open{display:block}
+.modal-box{max-width:780px;margin:36px auto;background:#fff;border-radius:14px;
+  box-shadow:0 24px 60px rgba(0,0,0,.38);overflow:hidden}
+.modal-head{display:flex;align-items:flex-start;gap:14px;padding:18px 22px;
+  background:linear-gradient(180deg,var(--nav),var(--nav2));color:#fff}
+.modal-head h3{margin:0;font-family:var(--serif);font-size:1.22rem;line-height:1.25}
+.modal-head p{margin:5px 0 0;font-size:.78rem;color:#b9cbda}
+.modal-close{margin-left:auto;flex:0 0 auto;background:rgba(255,255,255,.12);
+  border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:8px;width:34px;height:34px;
+  font-size:1rem;cursor:pointer}
+.modal-close:hover{background:rgba(255,255,255,.26)}
+.modal-tabs{display:flex;gap:16px;padding:12px 22px 0;border-bottom:1px solid var(--line);background:#fcfaf5}
+.modal-tab{border:0;background:none;cursor:pointer;font-family:var(--mono);font-size:.66rem;
+  letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--mut);
+  padding:8px 2px 10px;border-bottom:3px solid transparent}
+.modal-tab.active{color:var(--nav);border-bottom-color:var(--gold)}
+.modal-body{padding:20px 24px 6px;max-height:58vh;overflow-y:auto}
+.trecho{margin-bottom:24px}
+.trecho h4{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold-ink);margin:0 0 10px;font-weight:600}
+.trecho p{margin:0 0 11px;font-size:.97rem;line-height:1.75;color:var(--ink)}
+.modal-body.orig .trecho p{font-family:var(--serif);font-size:.96rem;color:#2f3e4b}
+.modal-foot{padding:14px 24px 18px;border-top:1px solid var(--line);font-size:.76rem;
+  color:var(--mut);line-height:1.65}
+
 /* calculadora eleitoral */
 .calc{margin:18px 0;padding:16px 18px;border:1.5px solid var(--line);border-radius:12px;background:#fcfaf5}
 .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-bottom:14px}
@@ -983,7 +1016,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <h4>Para aprofundar</h4>
             <ul>
               <li>Aristóteles, <em>Política</em>, Livro I (a pólis e o homem como animal político). <a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Maquiavel, <em>O Príncipe</em>, caps. XV–XVIII. <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a></li>
+              <li>Maquiavel, <em>O Príncipe</em>, caps. XV–XVIII. <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a> <button class="read-open" data-read="maquiavel" type="button">Trecho traduzido</button></li>
               <li>Max Weber, <em>Ciência e Política: duas vocações</em> (1919). <a class="read en" href="https://archive.org/details/max-weber-1919-wissenschaft-als-beruf" target="_blank" rel="noopener">Original (Ciência)</a> <a class="read en" href="https://archive.org/details/weber-max-1919-politik-als-beruf" target="_blank" rel="noopener">Original (Política)</a></li>
               <li>Hannah Arendt, <em>O que é política?</em> <a class="read borrow" href="https://archive.org/details/promiseofpolitic0000aren" target="_blank" rel="noopener">Emprestar (inglês)</a></li>
               <li>Norberto Bobbio, <em>Estado, Governo, Sociedade</em>, parte I. <a class="read borrow" href="https://archive.org/details/estadogobiernoso0000bobb" target="_blank" rel="noopener">Emprestar (espanhol)</a></li>
@@ -3303,7 +3336,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <td>Maquiavel, <em>O Príncipe</em></td>
               <td>Capítulos XV a XVIII. É o núcleo do realismo político — meia hora de leitura.</td>
               <td>1</td>
-              <td><a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a></td>
+              <td><a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a> <button class="read-open" data-read="maquiavel" type="button">Trecho traduzido</button></td>
             </tr>
             <tr>
               <td>Hobbes, <em>Leviatã</em></td>
@@ -3321,7 +3354,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <td>Rousseau, <em>Do Contrato Social</em></td>
               <td>Livro I, caps. 6–8 (o pacto e a vontade geral) e Livro II, caps. 1–4 (soberania)</td>
               <td>1</td>
-              <td><a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">Ler</a></td>
+              <td><a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">Ler</a> <button class="read-open" data-read="rousseau" type="button">Trecho traduzido</button></td>
             </tr>
             <tr>
               <td>Montesquieu, <em>O Espírito das Leis</em></td>
@@ -3704,6 +3737,24 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
       Material de estudo. Não substitui a Lei Orgânica do seu município, o Regimento Interno da sua Câmara nem orientação jurídica.
     </div>
   </main>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h3 id="modal-title"></h3>
+        <p id="modal-sub"></p>
+      </div>
+      <button class="modal-close" id="modal-close" aria-label="Fechar leitura">&times;</button>
+    </div>
+    <div class="modal-tabs">
+      <button class="modal-tab active" data-tab="pt" type="button">Português</button>
+      <button class="modal-tab" data-tab="orig" type="button">Original</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-foot" id="modal-foot"></div>
+  </div>
 </div>
 
 <script>
@@ -5046,6 +5097,137 @@ function initCalc(){
     out.innerHTML=html;
   });
 }
+
+/* ============ LEITURAS TRADUZIDAS (MODAL) ============ */
+const READS={
+  maquiavel:{
+    titulo:'Maquiavel — O Príncipe',
+    sub:'Trechos traduzidos para este curso a partir do original italiano de 1513, em domínio público.',
+    ref:'MAQUIAVEL, Niccolò. Il Principe (1513). Capítulos XV, XVII e XVIII. Texto original em domínio público; tradução livre para este curso. Original consultado: edição italiana de domínio público no Internet Archive.',
+    trechos:[
+      {
+        cap:'Capítulo XV — Dos modos e governos de um príncipe para com os súditos e os amigos',
+        pt:[
+          'Resta agora ver quais devem ser os modos e os governos de um príncipe para com os súditos e para com os amigos.',
+          'E, porque sei que muitos escreveram sobre isto, duvido, ao escrever também eu, de não ser tido por presunçoso, afastando-me — sobretudo ao disputar esta matéria — dos caminhos dos outros. Mas, tendo sido a minha intenção escrever coisa útil a quem a entende, pareceu-me mais conveniente seguir a verdade efetiva da coisa do que a imaginação dela.',
+          'Porque muitos imaginam repúblicas e principados que nunca se viram nem se soube que existissem de verdade; porque há tanta distância de como se vive a como se deveria viver, que aquele que deixa o que se faz pelo que se deveria fazer aprende antes a ruína do que a própria conservação.'
+        ],
+        orig:[
+          'Resta ora a vedere quali debbano essere e\' modi e governi di uno principe verso e sudditi e verso li amici.',
+          'E perché io so che molti di questo hanno scritto, dubito, scrivendone ancora io, non essere tenuto prosuntuoso, partendomi, massime nel disputare questa materia, dalli ordini delli altri. Ma sendo l\'intenzione mia stata scrivere cosa che sia utile a chi la intende, mi è parso più conveniente andare drieto alla verità effettuale della cosa, che alla immaginazione di essa.',
+          'Perché molti si immaginano republiche e principati che non si sono mai visti né conosciuti essere in vero; perché egli è tanto discosto da come si vive a come si doveria vivere, che colui che lascia quello che si fa per quello che si doveria fare impara presto a rovinare più tosto che a conservarsi.'
+        ]
+      },
+      {
+        cap:'Capítulo XVII — Da crueldade e da clemência; e se é melhor ser amado que temido',
+        pt:[
+          'Descendo ao particular: todo príncipe deve desejar ser tido por clemente e não cruel; todavia, deve advertir de não usar mal essa clemência.',
+          'E é muito mais seguro ser temido do que amado, quando se tenha de faltar a um dos dois.'
+        ],
+        orig:[
+          'Descendendo poi al particolare, dico che ogni principe debbe desiderare di essere tenuto pietoso e non crudele; nondimanco debbe avvertire di non usare male questa pietà.',
+          '… è molto più sicuro l\'essere temuto che amato, quando si abbia a mancare dell\'uno de\' dua.'
+        ]
+      },
+      {
+        cap:'Capítulo XVIII — De que modo os príncipes devem observar a palavra dada',
+        pt:[
+          'Sendo, portanto, um príncipe necessitado de saber bem usar a besta e o homem, deve, daquelas, tomar a raposa e o leão.',
+          'E os homens, em geral, julgam mais pelos olhos do que pelas mãos; porque todos veem o que pareces, poucos sentem o que és.'
+        ],
+        orig:[
+          'Sendo adunque uno principe necessitato sapere bene usare la bestia e l\'uomo, debbe di quelle pigliare la golpe e il lione.',
+          '… li uomini in universali iudicano più alli occhi che alle mani; perché ognuno vede quello che tu pari, pochi sentono quello che tu se\'.'
+        ]
+      }
+    ]
+  },
+  rousseau:{
+    titulo:'Rousseau — Do Contrato Social',
+    sub:'Trechos traduzidos para este curso a partir do original francês de 1762, em domínio público.',
+    ref:'ROUSSEAU, Jean-Jacques. Du contrat social, ou Principes du droit politique (1762). Livro I, capítulos VI, VII e VIII. Texto original em domínio público; tradução livre para este curso. Original consultado: edição de 1762 no Internet Archive (item ducontratso00rous).',
+    trechos:[
+      {
+        cap:'Livro I, capítulo VI — Do pacto social',
+        pt:[
+          'Suponho os homens chegados àquele ponto em que os obstáculos que prejudicam a sua conservação no estado de natureza superam, pela sua resistência, as forças que cada indivíduo pode empregar para se manter nesse estado. Então este estado primitivo não pode mais subsistir, e o gênero humano pereceria se não mudasse a sua maneira de ser.',
+          'Encontrar uma forma de associação que defenda e proteja de toda a força comum a pessoa e os bens de cada associado, e pela qual cada um, unindo-se a todos, não obedeça todavia senão a si mesmo, e permaneça tão livre como antes. Este é o problema fundamental cuja solução o Contrato Social dá.'
+        ],
+        orig:[
+          'Je suppose les hommes parvenus à ce point où les obstacles qui nuisent à leur conservation dans l\'état de nature l\'emportent par leur résistance sur les forces que chaque individu peut employer pour se maintenir dans cet état. Alors cet état primitif ne peut plus subsister, et le genre humain périrait s\'il ne changeait sa manière d\'être.',
+          'Trouver une forme d\'association qui défende et protège de toute la force commune la personne et les biens de chaque associé, et par laquelle chacun, s\'unissant à tous, n\'obéisse pourtant qu\'à lui-même, et reste aussi libre qu\'auparavant. Tel est le problème fondamental dont le Contrat social donne la solution.'
+        ]
+      },
+      {
+        cap:'Livro I, capítulo VII — Do soberano',
+        pt:[
+          'Vê-se por esta fórmula que o ato de associação encerra um compromisso recíproco do público com os particulares, e que cada indivíduo, contratando, por assim dizer, consigo mesmo, encontra-se obrigado sob uma dupla relação: como membro do soberano em relação aos particulares, e como membro do Estado em relação ao soberano.'
+        ],
+        orig:[
+          'On voit par cette formule que l\'acte d\'association renferme un engagement réciproque du public avec les particuliers, et que chaque individu, contractant, pour ainsi dire, avec lui-même, se trouve engagé sous un double rapport: savoir, comme membre du souverain envers les particuliers, et comme membre de l\'État envers le souverain.'
+        ]
+      },
+      {
+        cap:'Livro I, capítulo VIII — Do estado civil',
+        pt:[
+          'Esta passagem do estado de natureza ao estado civil produz no homem uma mudança muito notável, substituindo na sua conduta a justiça ao instinto, e dando às suas ações a moralidade que antes lhes faltava.',
+          'O que o homem perde pelo contrato social é a sua liberdade natural e um direito ilimitado a tudo o que o tenta e que ele pode alcançar; o que ele ganha é a liberdade civil e a propriedade de tudo o que possui.'
+        ],
+        orig:[
+          'Ce passage de l\'état de nature à l\'état civil produit dans l\'homme un changement très remarquable, en substituant dans sa conduite la justice à l\'instinct, et donnant à ses actions la moralité qui leur manquait auparavant.',
+          'Ce que l\'homme perd par le contrat social, c\'est sa liberté naturelle et un droit illimité à tout ce qui le tente et qu\'il peut atteindre; ce qu\'il gagne, c\'est la liberté civile et la propriété de tout ce qu\'il possède.'
+        ]
+      }
+    ]
+  }
+};
+
+let modalTab='pt', leituraAtual=null;
+function renderLeitura(key,tab){
+  const d=READS[key];
+  if(!d)return;
+  document.getElementById('modal-title').textContent=d.titulo;
+  document.getElementById('modal-sub').textContent=d.sub;
+  const body=document.getElementById('modal-body');
+  body.className='modal-body'+(tab==='orig'?' orig':'');
+  body.innerHTML=d.trechos.map(t=>{
+    const paras=(tab==='orig'?t.orig:t.pt).map(p=>'<p>'+p+'</p>').join('');
+    return '<div class="trecho"><h4>'+t.cap+'</h4>'+paras+'</div>';
+  }).join('');
+  document.getElementById('modal-foot').textContent=d.ref;
+  document.querySelectorAll('.modal-tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+  body.scrollTop=0;
+}
+function abrirLeitura(key){
+  if(!READS[key])return;
+  leituraAtual=key; modalTab='pt';
+  renderLeitura(key,modalTab);
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow='hidden';
+  document.getElementById('modal-close').focus();
+}
+function fecharLeitura(){
+  document.getElementById('modal').classList.remove('open');
+  document.body.style.overflow='';
+  if(leituraAtual){
+    const b=document.querySelector('[data-read="'+leituraAtual+'"]');
+    if(b)b.focus();
+  }
+}
+document.getElementById('modal-close').addEventListener('click',fecharLeitura);
+document.getElementById('modal').addEventListener('click',e=>{
+  if(e.target.id==='modal')fecharLeitura();
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&document.getElementById('modal').classList.contains('open'))fecharLeitura();
+});
+document.querySelectorAll('.modal-tab').forEach(b=>{
+  b.addEventListener('click',()=>{modalTab=b.dataset.tab;renderLeitura(leituraAtual,modalTab);});
+});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-read]');
+  if(b){e.preventDefault();abrirLeitura(b.dataset.read);}
+});
 
 /* ============ INIT ============ */
 paintProgress();

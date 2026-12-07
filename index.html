@@ -333,6 +333,28 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 .read.borrow{color:#6b4ea8;border-color:rgba(107,78,168,.45)}
 .read.borrow:hover{background:#6b4ea8;color:#fff;border-color:#6b4ea8}
 
+/* leitura inline (sem modal, sem redirecionar) */
+.leitura{margin:18px 0;border:1.5px solid var(--line);border-radius:12px;background:#fcfaf5;overflow:hidden}
+.leitura>summary{cursor:pointer;padding:14px 18px;font-family:var(--mono);font-size:.68rem;
+  letter-spacing:.07em;text-transform:uppercase;color:var(--green);font-weight:700;list-style:none}
+.leitura>summary::-webkit-details-marker{display:none}
+.leitura>summary:before{content:"\25B8  ";display:inline-block;transition:.2s}
+.leitura[open]>summary:before{transform:rotate(90deg)}
+.leitura-corpo{padding:2px 20px 18px}
+.leitura .trecho{margin-bottom:20px}
+.leitura .trecho h4{font-family:var(--mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--gold-ink);margin:0 0 9px;font-weight:600}
+.leitura .trecho p{margin:0 0 10px;font-size:.96rem;line-height:1.72}
+.leitura-orig{margin-top:8px}
+.leitura-orig>summary{cursor:pointer;font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--mut);list-style:none}
+.leitura-orig>summary::-webkit-details-marker{display:none}
+.leitura-orig>summary:before{content:"\25B8  ";display:inline-block;transition:.2s}
+.leitura-orig[open]>summary:before{transform:rotate(90deg)}
+.leitura-orig p{font-family:var(--serif);font-size:.92rem;color:#2f3e4b;margin:9px 0;line-height:1.7}
+.leitura-ref{font-size:.74rem;color:var(--mut);border-top:1px solid var(--line);
+  padding-top:10px;margin:16px 0 0;line-height:1.6}
+
 /* botao que abre o modal de leitura */
 .read-open{display:inline-block;margin-left:7px;cursor:pointer;font-family:var(--mono);font-size:.64rem;
   letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--green);background:#fff;
@@ -1021,12 +1043,48 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <h4>Para aprofundar</h4>
             <ul>
               <li>Aristóteles, <em>Política</em>, Livro I (a pólis e o homem como animal político). <a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Maquiavel, <em>O Príncipe</em>, caps. XV–XVIII. <button class="read-open" data-read="maquiavel" type="button">Ler</button></li>
+              <li>Maquiavel, <em>O Príncipe</em>, caps. XV–XVIII. <span class="nosrc">trechos traduzidos logo abaixo</span></li>
               <li>Max Weber, <em>Ciência e Política: duas vocações</em> (1919). <a class="read en" href="https://archive.org/details/max-weber-1919-wissenschaft-als-beruf" target="_blank" rel="noopener">Original (Ciência)</a> <a class="read en" href="https://archive.org/details/weber-max-1919-politik-als-beruf" target="_blank" rel="noopener">Original (Política)</a></li>
               <li>Hannah Arendt, <em>O que é política?</em> <a class="read borrow" href="https://archive.org/details/promiseofpolitic0000aren" target="_blank" rel="noopener">Emprestar (inglês)</a></li>
               <li>Norberto Bobbio, <em>Estado, Governo, Sociedade</em>, parte I. <a class="read borrow" href="https://archive.org/details/estadogobiernoso0000bobb" target="_blank" rel="noopener">Emprestar (espanhol)</a></li>
             </ul>
           </div>
+
+          <details class="leitura">
+            <summary>Ler aqui os trechos traduzidos — Maquiavel, <em>O Príncipe</em> (caps. XV, XVII e XVIII)</summary>
+            <div class="leitura-corpo">
+              <div class="trecho">
+                <h4>Capítulo XV — Dos modos e governos de um príncipe para com os súditos e os amigos</h4>
+                <p>Resta agora ver quais devem ser os modos e os governos de um príncipe para com os súditos e para com os amigos.</p>
+                <p>E, porque sei que muitos escreveram sobre isto, duvido, ao escrever também eu, de não ser tido por presunçoso, afastando-me — sobretudo ao disputar esta matéria — dos caminhos dos outros. Mas, tendo sido a minha intenção escrever coisa útil a quem a entende, pareceu-me mais conveniente seguir a verdade efetiva da coisa do que a imaginação dela.</p>
+                <p>Porque muitos imaginam repúblicas e principados que nunca se viram nem se soube que existissem de verdade; porque há tanta distância de como se vive a como se deveria viver, que aquele que deixa o que se faz pelo que se deveria fazer aprende antes a ruína do que a própria conservação.</p>
+                <details class="leitura-orig"><summary>Ver original em italiano</summary>
+                  <p>Resta ora a vedere quali debbano essere e' modi e governi di uno principe verso e sudditi e verso li amici.</p>
+                  <p>E perché io so che molti di questo hanno scritto, dubito, scrivendone ancora io, non essere tenuto prosuntuoso, partendomi, massime nel disputare questa materia, dalli ordini delli altri. Ma sendo l'intenzione mia stata scrivere cosa che sia utile a chi la intende, mi è parso più conveniente andare drieto alla verità effettuale della cosa, che alla immaginazione di essa.</p>
+                  <p>Perché molti si immaginano republiche e principati che non si sono mai visti né conosciuti essere in vero; perché egli è tanto discosto da come si vive a come si doveria vivere, che colui che lascia quello che si fa per quello che si doveria fare impara presto a rovinare più tosto che a conservarsi.</p>
+                </details>
+              </div>
+              <div class="trecho">
+                <h4>Capítulo XVII — Da crueldade e da clemência; e se é melhor ser amado que temido</h4>
+                <p>Descendo ao particular: todo príncipe deve desejar ser tido por clemente e não cruel; todavia, deve advertir de não usar mal essa clemência.</p>
+                <p>E é muito mais seguro ser temido do que amado, quando se tenha de faltar a um dos dois.</p>
+                <details class="leitura-orig"><summary>Ver original em italiano</summary>
+                  <p>Descendendo poi al particolare, dico che ogni principe debbe desiderare di essere tenuto pietoso e non crudele; nondimanco debbe avvertire di non usare male questa pietà.</p>
+                  <p>… è molto più sicuro l'essere temuto che amato, quando si abbia a mancare dell'uno de' dua.</p>
+                </details>
+              </div>
+              <div class="trecho">
+                <h4>Capítulo XVIII — De que modo os príncipes devem observar a palavra dada</h4>
+                <p>Sendo, portanto, um príncipe necessitado de saber bem usar a besta e o homem, deve, daquelas, tomar a raposa e o leão.</p>
+                <p>E os homens, em geral, julgam mais pelos olhos do que pelas mãos; porque todos veem o que pareces, poucos sentem o que és.</p>
+                <details class="leitura-orig"><summary>Ver original em italiano</summary>
+                  <p>Sendo adunque uno principe necessitato sapere bene usare la bestia e l'uomo, debbe di quelle pigliare la golpe e il lione.</p>
+                  <p>… li uomini in universali iudicano più alli occhi che alle mani; perché ognuno vede quello che tu pari, pochi sentono quello che tu se'.</p>
+                </details>
+              </div>
+              <p class="leitura-ref"><strong>Referência:</strong> MAQUIAVEL, Niccolò. <em>Il Principe</em> (1513), caps. XV, XVII e XVIII. Original em domínio público; tradução livre para este curso. Texto integral em português: <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">eBooksBrasil</a></p>
+            </div>
+          </details>
 
           <div class="box warn">
             <h4>Exercício de escrita</h4>
@@ -1214,6 +1272,38 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <li>Charles Tilly, <em>Coerção, capital e Estados europeus</em>. <a class="read borrow" href="https://archive.org/details/coercioncapitale0000till" target="_blank" rel="noopener">Emprestar (inglês)</a></li>
             </ul>
           </div>
+
+          <details class="leitura">
+            <summary>Ler aqui os trechos traduzidos — Rousseau, <em>Do Contrato Social</em> (Livro I, caps. VI–VIII)</summary>
+            <div class="leitura-corpo">
+              <div class="trecho">
+                <h4>Livro I, capítulo VI — Do pacto social</h4>
+                <p>Suponho os homens chegados àquele ponto em que os obstáculos que prejudicam a sua conservação no estado de natureza superam, pela sua resistência, as forças que cada indivíduo pode empregar para se manter nesse estado. Então este estado primitivo não pode mais subsistir, e o gênero humano pereceria se não mudasse a sua maneira de ser.</p>
+                <p>Encontrar uma forma de associação que defenda e proteja de toda a força comum a pessoa e os bens de cada associado, e pela qual cada um, unindo-se a todos, não obedeça todavia senão a si mesmo, e permaneça tão livre como antes. Este é o problema fundamental cuja solução o Contrato Social dá.</p>
+                <details class="leitura-orig"><summary>Ver original em francês</summary>
+                  <p>Je suppose les hommes parvenus à ce point où les obstacles qui nuisent à leur conservation dans l'état de nature l'emportent par leur résistance sur les forces que chaque individu peut employer pour se maintenir dans cet état. Alors cet état primitif ne peut plus subsister, et le genre humain périrait s'il ne changeait sa manière d'être.</p>
+                  <p>Trouver une forme d'association qui défende et protège de toute la force commune la personne et les biens de chaque associé, et par laquelle chacun, s'unissant à tous, n'obéisse pourtant qu'à lui-même, et reste aussi libre qu'auparavant. Tel est le problème fondamental dont le Contrat social donne la solution.</p>
+                </details>
+              </div>
+              <div class="trecho">
+                <h4>Livro I, capítulo VII — Do soberano</h4>
+                <p>Vê-se por esta fórmula que o ato de associação encerra um compromisso recíproco do público com os particulares, e que cada indivíduo, contratando, por assim dizer, consigo mesmo, encontra-se obrigado sob uma dupla relação: como membro do soberano em relação aos particulares, e como membro do Estado em relação ao soberano.</p>
+                <details class="leitura-orig"><summary>Ver original em francês</summary>
+                  <p>On voit par cette formule que l'acte d'association renferme un engagement réciproque du public avec les particuliers, et que chaque individu, contractant, pour ainsi dire, avec lui-même, se trouve engagé sous un double rapport: savoir, comme membre du souverain envers les particuliers, et comme membre de l'État envers le souverain.</p>
+                </details>
+              </div>
+              <div class="trecho">
+                <h4>Livro I, capítulo VIII — Do estado civil</h4>
+                <p>Esta passagem do estado de natureza ao estado civil produz no homem uma mudança muito notável, substituindo na sua conduta a justiça ao instinto, e dando às suas ações a moralidade que antes lhes faltava.</p>
+                <p>O que o homem perde pelo contrato social é a sua liberdade natural e um direito ilimitado a tudo o que o tenta e que ele pode alcançar; o que ele ganha é a liberdade civil e a propriedade de tudo o que possui.</p>
+                <details class="leitura-orig"><summary>Ver original em francês</summary>
+                  <p>Ce passage de l'état de nature à l'état civil produit dans l'homme un changement très remarquable, en substituant dans sa conduite la justice à l'instinct, et donnant à ses actions la moralité qui leur manquait auparavant.</p>
+                  <p>Ce que l'homme perd par le contrat social, c'est sa liberté naturelle et un droit illimité à tout ce qui le tente et qu'il peut atteindre; ce qu'il gagne, c'est la liberté civile et la propriété de tout ce qu'il possède.</p>
+                </details>
+              </div>
+              <p class="leitura-ref"><strong>Referência:</strong> ROUSSEAU, Jean-Jacques. <em>Du contrat social, ou Principes du droit politique</em> (1762), Livro I, caps. VI, VII e VIII. Original em domínio público; tradução livre para este curso. Texto integral em português: <a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">eBooksBrasil</a></p>
+            </div>
+          </details>
 
           <div class="box warn">
             <h4>Exercício de leitura legal</h4>
@@ -3323,12 +3413,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 
         <div class="box vereador" style="margin-top:0">
           <h4>Leituras traduzidas — Português | Original</h4>
-          <p>Dois clássicos com trechos <strong>traduzidos por este curso</strong>, direto do original em domínio público. O modal abre no português e tem uma aba com o texto no idioma original.</p>
-          <p style="margin-top:12px">
-            <button class="btn primary" data-read="maquiavel" type="button">Maquiavel — O Príncipe</button>
-            &nbsp;
-            <button class="btn primary" data-read="rousseau" type="button">Rousseau — Do Contrato Social</button>
-          </p>
+          <p>Os trechos de Maquiavel e Rousseau já estão traduzidos <strong>dentro das lições</strong>, para você ler sem sair da página: Módulo 1, Lição 1.1 (Maquiavel) e Lição 1.3 (Rousseau). Cada trecho tem o texto em português e, logo abaixo, o original no idioma de origem.</p>
         </div>
 
         <div class="box deep" style="margin-top:18px">
@@ -3351,7 +3436,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <td>Maquiavel, <em>O Príncipe</em></td>
               <td>Capítulos XV a XVIII. É o núcleo do realismo político — meia hora de leitura.</td>
               <td>1</td>
-              <td><button class="read-open" data-read="maquiavel" type="button">Ler</button></td>
+              <td>Traduzido na Lição 1.1, abaixo do quadro "Para aprofundar"</td>
             </tr>
             <tr>
               <td>Hobbes, <em>Leviatã</em></td>
@@ -3369,7 +3454,7 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
               <td>Rousseau, <em>Do Contrato Social</em></td>
               <td>Livro I, caps. 6–8 (o pacto e a vontade geral) e Livro II, caps. 1–4 (soberania)</td>
               <td>1</td>
-              <td><button class="read-open" data-read="rousseau" type="button">Ler</button></td>
+              <td>Traduzido na Lição 1.3, abaixo do quadro "Para aprofundar"</td>
             </tr>
             <tr>
               <td>Montesquieu, <em>O Espírito das Leis</em></td>
@@ -3586,10 +3671,10 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <h5>Clássicos do pensamento político</h5>
             <ul>
               <li>Aristóteles. <em>Política</em>. Livro I e Livro III. <a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Nicolau Maquiavel. <em>O Príncipe</em> (1513). <button class="read-open" data-read="maquiavel" type="button">Ler</button></li>
+              <li>Nicolau Maquiavel. <em>O Príncipe</em> (1513). <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a></li>
               <li>Thomas Hobbes. <em>Leviatã</em> (1651). Caps. XIII, XVII e XVIII. <a class="read en" href="https://www.gutenberg.org/ebooks/3207" target="_blank" rel="noopener">Ler em inglês</a></li>
               <li>John Locke. <em>Segundo Tratado sobre o Governo Civil</em> (1689). <a class="read en" href="https://www.gutenberg.org/ebooks/7370" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Jean-Jacques Rousseau. <em>Do Contrato Social</em> (1762). <button class="read-open" data-read="rousseau" type="button">Ler</button></li>
+              <li>Jean-Jacques Rousseau. <em>Do Contrato Social</em> (1762). <a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">Ler</a></li>
               <li>Montesquieu. <em>O Espírito das Leis</em> (1748). Livros II e XI. <a class="read en" href="https://archive.org/details/spiritlaws00secogoog" target="_blank" rel="noopener">Ler em inglês</a></li>
             </ul>
 

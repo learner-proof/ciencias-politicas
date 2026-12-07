@@ -334,9 +334,9 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 .read.borrow:hover{background:#6b4ea8;color:#fff;border-color:#6b4ea8}
 
 /* botao que abre o modal de leitura */
-.read-open{display:inline-block;margin-left:7px;cursor:pointer;font-family:var(--mono);font-size:.6rem;
-  letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:var(--green);background:#fff;
-  border:1px solid rgba(11,107,79,.45);border-radius:5px;padding:2px 8px;vertical-align:middle;transition:.14s}
+.read-open{display:inline-block;margin-left:7px;cursor:pointer;font-family:var(--mono);font-size:.64rem;
+  letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--green);background:#fff;
+  border:1.5px solid rgba(11,107,79,.55);border-radius:5px;padding:3px 9px;vertical-align:middle;transition:.14s}
 .read-open:hover{background:var(--green);color:#fff;border-color:var(--green)}
 
 /* modal de leitura bilingue */
@@ -487,6 +487,11 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
           <h2><span class="num">Comece aqui</span>Você está no Módulo 1</h2>
           <p class="sub">Quatro lições e um quiz de 15 questões. Cerca de 6 horas de estudo. Leva você de "não sei por onde começar" a uma base sólida de vocabulário político.</p>
           <div class="cards">
+            <a class="card" href="#guia">
+              <span class="n" style="color:var(--green)">Novo</span>
+              <h4>Leituras traduzidas</h4>
+              <p>Maquiavel e Rousseau em português, com o original ao lado — trechos traduzidos, direto no navegador.</p>
+            </a>
             <a class="card" href="#m1">
               <span class="n">Lição 1.1</span>
               <h4>O que é política</h4>
@@ -3316,7 +3321,17 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
           <p class="sub">Você não precisa ler 20 livros para fazer este curso. Precisa ler <strong>os capítulos certos</strong> — e esta página diz quais são.</p>
         </div>
 
-        <div class="box deep" style="margin-top:0">
+        <div class="box vereador" style="margin-top:0">
+          <h4>Leituras traduzidas — Português | Original</h4>
+          <p>Dois clássicos com trechos <strong>traduzidos por este curso</strong>, direto do original em domínio público. O modal abre no português e tem uma aba com o texto no idioma original.</p>
+          <p style="margin-top:12px">
+            <button class="btn primary" data-read="maquiavel" type="button">Maquiavel — O Príncipe</button>
+            &nbsp;
+            <button class="btn primary" data-read="rousseau" type="button">Rousseau — Do Contrato Social</button>
+          </p>
+        </div>
+
+        <div class="box deep" style="margin-top:18px">
           <h4>Por que capítulos e não páginas</h4>
           <p>Número de página muda conforme a edição, a reimpressão e o arquivo que você tem em mãos. <strong>Capítulo e seção não mudam.</strong> Com a referência por capítulo, este guia funciona para o livro da biblioteca, para o empréstimo digital do Internet Archive e para qualquer PDF que você já tenha.</p>
           <p>Tempo estimado total das leituras essenciais: <strong>cerca de 30 horas</strong>. O curso inteiro tem 116 — ou seja, você lê só o que muda a sua capacidade de decidir.</p>
@@ -3571,10 +3586,10 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
             <h5>Clássicos do pensamento político</h5>
             <ul>
               <li>Aristóteles. <em>Política</em>. Livro I e Livro III. <a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Nicolau Maquiavel. <em>O Príncipe</em> (1513). <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a></li>
+              <li>Nicolau Maquiavel. <em>O Príncipe</em> (1513). <a class="read" href="https://www.ebooksbrasil.org/eLibris/principe.html" target="_blank" rel="noopener">Ler</a> <button class="read-open" data-read="maquiavel" type="button">Trecho traduzido</button></li>
               <li>Thomas Hobbes. <em>Leviatã</em> (1651). Caps. XIII, XVII e XVIII. <a class="read en" href="https://www.gutenberg.org/ebooks/3207" target="_blank" rel="noopener">Ler em inglês</a></li>
               <li>John Locke. <em>Segundo Tratado sobre o Governo Civil</em> (1689). <a class="read en" href="https://www.gutenberg.org/ebooks/7370" target="_blank" rel="noopener">Ler em inglês</a></li>
-              <li>Jean-Jacques Rousseau. <em>Do Contrato Social</em> (1762). <a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">Ler</a></li>
+              <li>Jean-Jacques Rousseau. <em>Do Contrato Social</em> (1762). <a class="read" href="https://www.ebooksbrasil.org/eLibris/contratosocial.html" target="_blank" rel="noopener">Ler</a> <button class="read-open" data-read="rousseau" type="button">Trecho traduzido</button></li>
               <li>Montesquieu. <em>O Espírito das Leis</em> (1748). Livros II e XI. <a class="read en" href="https://archive.org/details/spiritlaws00secogoog" target="_blank" rel="noopener">Ler em inglês</a></li>
             </ul>
 

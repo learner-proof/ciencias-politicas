@@ -355,7 +355,32 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
 .leitura-ref{font-size:.74rem;color:var(--mut);border-top:1px solid var(--line);
   padding-top:10px;margin:16px 0 0;line-height:1.6}
 
+/* guia de leitura em lista (substitui a tabela larga) */
+.guia-lista{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+.guia-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow)}
+.guia-item h4{margin:0 0 9px;font-family:var(--sans);font-size:1rem;font-weight:700;color:var(--nav);line-height:1.35}
+.guia-item p{margin:0 0 6px;font-size:.9rem;line-height:1.62;color:var(--ink2)}
+.guia-item p:last-child{margin-bottom:0}
+.guia-rotulo{font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold-ink);font-weight:700;margin-right:5px}
+.guia-meta{margin-top:10px!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+  padding-top:9px;border-top:1px dashed var(--line2)}
+
+/* tabelas: nunca estouram a tela */
+.tbl td,.tbl th{word-break:break-word;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .tbl{display:block}
+  .tbl thead{display:none}
+  .tbl tbody{display:block}
+  .tbl tr{display:block;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;
+    padding:10px 14px;background:#fff;box-shadow:var(--shadow)}
+  .tbl td{display:block;border:0;padding:3px 0;white-space:normal!important}
+  .tbl td:first-child{font-weight:700;color:var(--nav);font-family:var(--sans)}
+  .tbl tr:nth-child(even) td{background:transparent}
+}
+
 /* botao que abre o modal de leitura */
+
 .read-open{display:inline-block;margin-left:7px;cursor:pointer;font-family:var(--mono);font-size:.64rem;
   letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--green);background:#fff;
   border:1.5px solid rgba(11,107,79,.55);border-radius:5px;padding:3px 9px;vertical-align:middle;transition:.14s}
@@ -3439,155 +3464,128 @@ nav a.q-link.active{background:rgba(14,138,102,.14);border-left-color:var(--gree
           <p style="margin-top:10px"><strong>Edições brasileiras</strong> (para biblioteca ou compra): Weber, <em>Ciência e Política</em> (Cultrix) e <em>Economia e Sociedade</em> (UnB); Bobbio, <em>Estado, Governo, Sociedade</em> (Paz e Terra); Dahl, <em>Poliarquia</em> (Edusp); Schumpeter (Unesp); Arendt, <em>Sobre a Violência</em> (Bertrand Brasil) e <em>O que é política?</em> (Bertrand Brasil); Schmitt (Del Rey); Tilly (Edusp); Faoro e Nunes Leal (Companhia das Letras); Murilo de Carvalho (Civilização Brasileira). Lukes, Huntington e Foucault em português: buscar em sebo ou biblioteca universitária.</p>
         </div>
 
-        <table class="tbl">
-          <thead><tr><th>Obra</th><th>Leia apenas</th><th>Módulo</th><th>Acesso</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>Aristóteles, <em>Política</em></td>
-              <td>Livro I, caps. 1–2 (formação da pólis, homem como animal político) e Livro III, caps. 6–8 (formas de governo)</td>
-              <td>1</td>
-              <td><a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Original</a></td>
-            </tr>
-            <tr>
-              <td>Maquiavel, <em>O Príncipe</em></td>
-              <td>Capítulos XV a XVIII. É o núcleo do realismo político — meia hora de leitura.</td>
-              <td>1</td>
-              <td>Traduzido na Lição 1.1, abaixo do quadro "Para aprofundar"</td>
-            </tr>
-            <tr>
-              <td>Hobbes, <em>Leviatã</em></td>
-              <td>Cap. XIII (estado de natureza), cap. XVII (o pacto) e cap. XVIII (direitos do soberano)</td>
-              <td>1</td>
-              <td><a class="read en" href="https://www.gutenberg.org/ebooks/3207" target="_blank" rel="noopener">Original</a></td>
-            </tr>
-            <tr>
-              <td>Locke, <em>Segundo Tratado</em></td>
-              <td>Caps. II, VIII e IX (direitos naturais e contrato) e cap. XIX (dissolução do governo)</td>
-              <td>1</td>
-              <td><a class="read en" href="https://www.gutenberg.org/ebooks/7370" target="_blank" rel="noopener">Original</a></td>
-            </tr>
-            <tr>
-              <td>Rousseau, <em>Do Contrato Social</em></td>
-              <td>Livro I, caps. 6–8 (o pacto e a vontade geral) e Livro II, caps. 1–4 (soberania)</td>
-              <td>1</td>
-              <td>Traduzido na Lição 1.3, abaixo do quadro "Para aprofundar"</td>
-            </tr>
-            <tr>
-              <td>Montesquieu, <em>O Espírito das Leis</em></td>
-              <td>Livro XI, caps. 4–6 — a separação dos poderes. É a única parte realmente indispensável.</td>
-              <td>1</td>
-              <td><a class="read en" href="https://archive.org/details/spiritlaws00secogoog" target="_blank" rel="noopener">Original</a></td>
-            </tr>
-            <tr>
-              <td>Weber, <em>Ciência e Política</em></td>
-              <td>Em "A política como vocação": a definição de Estado, os três tipos de dominação legítima e o trecho final sobre ética da convicção × ética da responsabilidade</td>
-              <td>1 e 17</td>
-              <td><a class="read en" href="https://archive.org/details/weber-max-1919-politik-als-beruf" target="_blank" rel="noopener">Original</a></td>
-            </tr>
-            <tr>
-              <td>Weber, <em>Economia e Sociedade</em></td>
-              <td>O capítulo sobre os tipos de dominação e o capítulo sobre burocracia. Nada além.</td>
-              <td>1 e 17</td>
-              <td><a class="read borrow" href="https://archive.org/details/economysocietyou0002webe" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Schmitt, <em>O conceito do político</em></td>
-              <td>As três primeiras seções — a construção do critério amigo/inimigo</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/conceptofpolitic0000schm" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Arendt, <em>Sobre a violência</em></td>
-              <td>Seções I e II — poder e violência não são a mesma coisa</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/onviolence00aren" target="_blank" rel="noopener">Emprestar</a></td>
-            </tr>
-            <tr>
-              <td>Arendt, <em>O que é política?</em></td>
-              <td>Os fragmentos sobre o sentido da política e a distinção entre política, violência e liberdade</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/promiseofpolitic0000aren" target="_blank" rel="noopener">Emprestar</a></td>
-            </tr>
-            <tr>
-              <td>Foucault, <em>Vigiar e Punir</em></td>
-              <td>Parte III, caps. 2 e 3 (disciplina e panóptico). O resto não é necessário aqui.</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/disciplinepunish0000fouc" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Bobbio, <em>Estado, Governo, Sociedade</em></td>
-              <td>A primeira parte (poder, formas de poder) e o capítulo sobre democracia</td>
-              <td>1 e 3</td>
-              <td><a class="read borrow" href="https://archive.org/details/estadogobiernoso0000bobb" target="_blank" rel="noopener">Emprestar (espanhol)</a></td>
-            </tr>
-            <tr>
-              <td>Dahl, <em>Poliarquia</em></td>
-              <td>Caps. 1 e 2 — a definição e as garantias institucionais</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/polyarchypartici0000robe" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Schumpeter, <em>Capitalismo, socialismo e democracia</em></td>
-              <td>Cap. XXI (a doutrina clássica da democracia) e cap. XXII</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/capitalismsocial0000schu" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Lukes, <em>Power: A Radical View</em></td>
-              <td>Cap. 1 — as três dimensões do poder. O livro é curto.</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/powerradicalview00luke" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Gramsci, <em>Cadernos do Cárcere</em></td>
-              <td>Os cadernos sobre hegemonia e sociedade civil (10 e 11)</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/quadernidelcarce0003unse" target="_blank" rel="noopener">Emprestar</a></td>
-            </tr>
-            <tr>
-              <td>Tilly, <em>Coerção, capital e Estados</em></td>
-              <td>Cap. 1 e cap. 3 — guerra, arrecadação e formação do Estado</td>
-              <td>1 e 2</td>
-              <td><a class="read borrow" href="https://archive.org/details/coercioncapitale0000till" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Huntington, <em>A terceira onda</em></td>
-              <td>Cap. 1 (o que é uma onda) e cap. 2 (por que ocorrem)</td>
-              <td>1</td>
-              <td><a class="read borrow" href="https://archive.org/details/thirdwavedemocra0000hunt" target="_blank" rel="noopener">Emprestar (inglês)</a></td>
-            </tr>
-            <tr>
-              <td>Abranches (1988)</td>
-              <td>O artigo inteiro — são cerca de 20 páginas e é a melhor explicação do presidencialismo brasileiro</td>
-              <td>1 e 3</td>
-              <td><a class="read" href="https://dados.iesp.uerj.br/artigos/?id=348" target="_blank" rel="noopener">Ler</a></td>
-            </tr>
-            <tr>
-              <td>Nunes Leal, <em>Coronelismo, enxada e voto</em></td>
-              <td>Cap. 1 e cap. 2 — o compromisso coronelista e o voto de cabresto</td>
-              <td>5 e 6</td>
-              <td><a class="read borrow" href="https://archive.org/details/isbn_0521214882" target="_blank" rel="noopener">Emprestar</a></td>
-            </tr>
-            <tr>
-              <td>Faoro, <em>Os donos do poder</em></td>
-              <td>Cap. 1 e cap. 2 — a formação do patrimonialismo brasileiro</td>
-              <td>5</td>
-              <td><a class="read paid" href="https://www.companhiadasletras.com.br/9786559210961-os-donos-do-poder-7164/p" target="_blank" rel="noopener">Prévia</a></td>
-            </tr>
-            <tr>
-              <td>Murilo de Carvalho, <em>Cidadania no Brasil</em></td>
-              <td>Cap. 1 (a construção da cidadania) e o capítulo sobre a república</td>
-              <td>5</td>
-              <td><span class="nosrc">sem fonte gratuita</span></td>
-            </tr>
-            <tr>
-              <td>Avritzer, <em>Participação e deliberação</em></td>
-              <td>Caps. 1 e 2 — teoria democrática e desenho institucional</td>
-              <td>1 e 3</td>
-              <td><a class="read" href="https://www.scielo.br/j/dados/a/xfPSZNfnDzgFpXmYBsDvrhd/" target="_blank" rel="noopener">Artigo</a></td>
-            </tr>
-          </tbody>
-        </table>
+        <ul class="guia-lista">
+            <li class="guia-item">
+              <h4>Aristóteles, <em>Política</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Livro I, caps. 1–2 (formação da pólis, homem como animal político) e Livro III, caps. 6–8 (formas de governo)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read en" href="https://www.gutenberg.org/ebooks/6762" target="_blank" rel="noopener">Original</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Maquiavel, <em>O Príncipe</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Capítulos XV a XVIII. É o núcleo do realismo político — meia hora de leitura.</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> Traduzido na Lição 1.1, abaixo do quadro "Para aprofundar"</p>
+            </li>
+            <li class="guia-item">
+              <h4>Hobbes, <em>Leviatã</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. XIII (estado de natureza), cap. XVII (o pacto) e cap. XVIII (direitos do soberano)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read en" href="https://www.gutenberg.org/ebooks/3207" target="_blank" rel="noopener">Original</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Locke, <em>Segundo Tratado</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Caps. II, VIII e IX (direitos naturais e contrato) e cap. XIX (dissolução do governo)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read en" href="https://www.gutenberg.org/ebooks/7370" target="_blank" rel="noopener">Original</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Rousseau, <em>Do Contrato Social</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Livro I, caps. 6–8 (o pacto e a vontade geral) e Livro II, caps. 1–4 (soberania)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> Traduzido na Lição 1.3, abaixo do quadro "Para aprofundar"</p>
+            </li>
+            <li class="guia-item">
+              <h4>Montesquieu, <em>O Espírito das Leis</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Livro XI, caps. 4–6 — a separação dos poderes. É a única parte realmente indispensável.</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read en" href="https://archive.org/details/spiritlaws00secogoog" target="_blank" rel="noopener">Original</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Weber, <em>Ciência e Política</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Em "A política como vocação": a definição de Estado, os três tipos de dominação legítima e o trecho final sobre ética da convicção × ética da responsabilidade</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 17 <span class="guia-rotulo">Acesso</span> <a class="read en" href="https://archive.org/details/weber-max-1919-politik-als-beruf" target="_blank" rel="noopener">Original</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Weber, <em>Economia e Sociedade</em></h4>
+              <p><span class="guia-rotulo">Leia</span> O capítulo sobre os tipos de dominação e o capítulo sobre burocracia. Nada além.</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 17 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/economysocietyou0002webe" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Schmitt, <em>O conceito do político</em></h4>
+              <p><span class="guia-rotulo">Leia</span> As três primeiras seções — a construção do critério amigo/inimigo</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/conceptofpolitic0000schm" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Arendt, <em>Sobre a violência</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Seções I e II — poder e violência não são a mesma coisa</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/onviolence00aren" target="_blank" rel="noopener">Emprestar</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Arendt, <em>O que é política?</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Os fragmentos sobre o sentido da política e a distinção entre política, violência e liberdade</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/promiseofpolitic0000aren" target="_blank" rel="noopener">Emprestar</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Foucault, <em>Vigiar e Punir</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Parte III, caps. 2 e 3 (disciplina e panóptico). O resto não é necessário aqui.</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/disciplinepunish0000fouc" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Bobbio, <em>Estado, Governo, Sociedade</em></h4>
+              <p><span class="guia-rotulo">Leia</span> A primeira parte (poder, formas de poder) e o capítulo sobre democracia</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 3 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/estadogobiernoso0000bobb" target="_blank" rel="noopener">Emprestar (espanhol)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Dahl, <em>Poliarquia</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Caps. 1 e 2 — a definição e as garantias institucionais</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/polyarchypartici0000robe" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Schumpeter, <em>Capitalismo, socialismo e democracia</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. XXI (a doutrina clássica da democracia) e cap. XXII</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/capitalismsocial0000schu" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Lukes, <em>Power: A Radical View</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 — as três dimensões do poder. O livro é curto.</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/powerradicalview00luke" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Gramsci, <em>Cadernos do Cárcere</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Os cadernos sobre hegemonia e sociedade civil (10 e 11)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/quadernidelcarce0003unse" target="_blank" rel="noopener">Emprestar</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Tilly, <em>Coerção, capital e Estados</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 e cap. 3 — guerra, arrecadação e formação do Estado</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 2 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/coercioncapitale0000till" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Huntington, <em>A terceira onda</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 (o que é uma onda) e cap. 2 (por que ocorrem)</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/thirdwavedemocra0000hunt" target="_blank" rel="noopener">Emprestar (inglês)</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Abranches (1988)</h4>
+              <p><span class="guia-rotulo">Leia</span> O artigo inteiro — são cerca de 20 páginas e é a melhor explicação do presidencialismo brasileiro</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 3 <span class="guia-rotulo">Acesso</span> <a class="read" href="https://dados.iesp.uerj.br/artigos/?id=348" target="_blank" rel="noopener">Ler</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Nunes Leal, <em>Coronelismo, enxada e voto</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 e cap. 2 — o compromisso coronelista e o voto de cabresto</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 5 e 6 <span class="guia-rotulo">Acesso</span> <a class="read borrow" href="https://archive.org/details/isbn_0521214882" target="_blank" rel="noopener">Emprestar</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Faoro, <em>Os donos do poder</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 e cap. 2 — a formação do patrimonialismo brasileiro</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 5 <span class="guia-rotulo">Acesso</span> <a class="read paid" href="https://www.companhiadasletras.com.br/9786559210961-os-donos-do-poder-7164/p" target="_blank" rel="noopener">Prévia</a></p>
+            </li>
+            <li class="guia-item">
+              <h4>Murilo de Carvalho, <em>Cidadania no Brasil</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Cap. 1 (a construção da cidadania) e o capítulo sobre a república</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 5 <span class="guia-rotulo">Acesso</span> <span class="nosrc">sem fonte gratuita</span></p>
+            </li>
+            <li class="guia-item">
+              <h4>Avritzer, <em>Participação e deliberação</em></h4>
+              <p><span class="guia-rotulo">Leia</span> Caps. 1 e 2 — teoria democrática e desenho institucional</p>
+              <p class="guia-meta"><span class="guia-rotulo">Módulo</span> 1 e 3 <span class="guia-rotulo">Acesso</span> <a class="read" href="https://www.scielo.br/j/dados/a/xfPSZNfnDzgFpXmYBsDvrhd/" target="_blank" rel="noopener">Artigo</a></p>
+            </li>
+          </ul>
 
         <article class="lesson">
           <div class="lesson-head">

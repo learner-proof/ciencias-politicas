@@ -4,31 +4,41 @@ Curso interativo em um único arquivo HTML, para quem quer se eleger vereador no
 
 **Acesse:** https://learner-proof.github.io/ciencias-politicas/
 
-## Módulos publicados
+## Módulos publicados (11 de 18)
 
-- **Módulo 1** — Política, poder e Estado (4 lições)
-- **Módulo 8** — Sistema eleitoral brasileiro (5 lições + calculadora de quociente eleitoral)
-- **Módulo 12** — Câmara Municipal e processo legislativo (5 lições)
-- **Módulo 17** — Administração Pública (5 lições)
-- **Módulo 18** — Regime jurídico dos mandatos (4 lições)
+| Módulo | Tema | Lições |
+|---|---|---|
+| 1 | Política, poder e Estado | 4 |
+| 5 | Sociologia política e clivagens | 4 |
+| 6 | Antropologia política | 4 |
+| 7 | Partidos e sistemas partidários | 4 |
+| 8 | Sistema eleitoral (com calculadora de quociente) | 5 |
+| 11 | Município, Lei Orgânica e competências | 4 |
+| 12 | Câmara Municipal e processo legislativo | 5 |
+| 13 | Orçamento público e ciclo orçamentário | 4 |
+| 14 | Fiscalização, controle e políticas públicas | 4 |
+| 17 | Administração Pública | 5 |
+| 18 | Regime jurídico dos mandatos | 4 |
 
-Total: 23 lições, 5 quizzes com 80 questões comentadas e caderno de exercícios com salvamento local.
+**Total:** 48 lições · 11 quizzes · 140 questões comentadas · 58 passos de progresso.
+
+## Leituras traduzidas
+
+Seis capítulos traduzidos na íntegra para o português, dentro das lições:
+
+- **Maquiavel, O Príncipe** — capítulos XV, XVII e XVIII (Lição 1.1)
+- **Rousseau, Do Contrato Social** — Livro I, capítulos VI, VII e VIII (Lição 1.3)
+
+Traduções feitas a partir de edições de domínio público, com referência no fim de cada bloco.
 
 ## Roteiro completo
 
-18 módulos em 6 blocos, ~116 horas:
+18 módulos em 6 blocos, ~116 horas. Faltam publicar: 2, 3, 4, 9, 10, 15 e 16.
 
-- Bloco I — Fundamentos (1 a 4)
-- Bloco II — Sociedade e representação (5 a 7)
-- Bloco III — Eleições, campanha e ética (8 a 10)
-- Bloco IV — O ofício de vereador (11 a 14)
-- Bloco V — Prática (15 e 16)
-- Bloco VI — Administração pública e regime dos mandatos (17 e 18)
+## Recursos
 
-## Botões de leitura
-
-A biblioteca traz links verificados para textos integrais gratuitos (domínio público e open access), empréstimo digital no Internet Archive e páginas oficiais de editoras. Nenhum link aponta para cópias não autorizadas.
-
-## Observação
-
-O botão "Enviar para revisão" funciona apenas na versão servida localmente, que grava as respostas em arquivo. Nesta versão publicada, ele cai automaticamente no modo "Copiar".
+- Quiz com correção comentada em cada módulo
+- Caderno de exercícios com salvamento local e backup em .md
+- Botão "Revisar com IA" que gera prompt de correção pronto
+- Biblioteca com links verificados (domínio público, open access, empréstimo digital e editoras)
+- Guia de leitura por capítulos, sem precisar ler o livro inteiro
